@@ -43,8 +43,6 @@ a{color:inherit}
 .nav ul{list-style:none;display:flex;gap:26px;margin:0;padding:0;align-items:center}
 .nav ul a{text-decoration:none;color:var(--muted);font-size:.95rem;padding:6px 0;border-bottom:2px solid transparent}
 .nav ul a:hover,.nav ul a.on{color:var(--heading);border-color:var(--heading)}
-.lang{font:500 .8rem var(--mono);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:5px 11px;cursor:pointer;color:var(--muted)}
-.lang:hover{border-color:var(--slate)}
 
 /* hero */
 .hero{position:relative;overflow:hidden;background:radial-gradient(ellipse 55% 60% at 10% 15%,rgba(65,90,119,.20),transparent 70%),radial-gradient(ellipse 45% 55% at 92% 25%,rgba(179,175,143,.30),transparent 70%),radial-gradient(ellipse 60% 50% at 65% 105%,rgba(159,176,196,.30),transparent 70%),linear-gradient(180deg,#e9eef4 0%,#f3f4f2 70%,var(--bg) 100%);padding:56px 0 72px}
@@ -230,12 +228,11 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
   <div class="wrap">
     <a class="brand" href="#top">Eloise He</a>
     <ul>
-      <li><a href="#work" data-i="nWork">Work</a></li>
-      <li class="hide-sm"><a href="#about" data-i="nAbout">About</a></li>
-      <li class="hide-sm"><a href="#experience" data-i="nExp">Experience</a></li>
-      <li class="hide-sm"><a href="Eloise_He_Resume.pdf?v=2026-11-24" target="_blank" rel="noopener" data-i="nResume">Résumé</a></li>
-      <li><a href="#contact" data-i="nContact">Contact</a></li>
-      <li><button class="lang" id="lang" aria-label="Switch language">中文</button></li>
+      <li><a href="#work">Work</a></li>
+      <li class="hide-sm"><a href="#about">About</a></li>
+      <li class="hide-sm"><a href="#experience">Experience</a></li>
+      <li class="hide-sm"><a href="Eloise_He_Resume.pdf?v=2026-11-24" target="_blank" rel="noopener">Résumé</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
 </nav>
@@ -251,17 +248,17 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
       <div class="blob"></div>
       <div class="ring"></div>
       <div class="avatar"><div><img src="photo.jpg" alt="Eloise He" width="320" height="320"></div></div>
-      <span class="sticker s1" data-i="st1">📊 Data @ Solid Ground</span>
-      <span class="sticker s2" data-i="st2">🔬 LAMDA, NJU</span>
-      <span class="sticker s3" data-i="st3">✏️ Fashion designer</span>
+      <span class="sticker s1">📊 Data @ Solid Ground</span>
+      <span class="sticker s2">🔬 LAMDA, NJU</span>
+      <span class="sticker s3">✏️ Fashion designer</span>
     </div>
     <div class="hero-text">
-    <span class="pill"><span data-i="pill">Statistics &amp; Informatics @ UW · Class of 2029</span></span>
+    <span class="pill"><span>Statistics &amp; Informatics @ UW · Class of 2029</span></span>
     <h1>Eloise He</h1>
-    <p class="role" data-i="role">Statistics Student &amp; Data Analyst</p>
-    <p class="lede" data-i="lede">I use data to answer real questions — from <mark class="hl">housing service gaps</mark> at a Seattle nonprofit to benchmarking <mark class="hl">machine-learning model reuse</mark> in research. Outside of that I build small, polished web apps people can actually use. Mainly working in <mark class="hl">Python, R, SQL</mark> and Tableau.</p>
+    <p class="role">Statistics Student &amp; Data Analyst</p>
+    <p class="lede">I use data to answer real questions — from <mark class="hl">housing service gaps</mark> at a Seattle nonprofit to benchmarking <mark class="hl">machine-learning model reuse</mark> in research. Outside of that I build small, polished web apps people can actually use. Mainly working in <mark class="hl">Python, R, SQL</mark> and Tableau.</p>
     <div class="cta">
-      <a class="btn primary" href="Eloise_He_Resume.pdf?v=2026-11-24" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span data-i="resume">Download Résumé</span></a>
+      <a class="btn primary" href="Eloise_He_Resume.pdf?v=2026-11-24" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span>Download Résumé</span></a>
       <div class="icons">
         <a class="ic" href="mailto:eloisehe8@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
         <a class="ic" href="https://github.com/xitong-eloise-he" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
@@ -274,10 +271,10 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
 
 <div class="wrap">
   <ul class="hi-bar">
-    <li><b>AIME</b><span data-i="h1">Qualifier · 2024</span></li>
-    <li><b>Hi-MCM</b><span data-i="h2">First Prize · 500+ teams</span></li>
-    <li><b>LAMDA, NJU</b><span data-i="h3">ML research assistant</span></li>
-    <li><b>Solid Ground</b><span data-i="h4">Data analyst</span></li>
+    <li><b>AIME</b><span>Qualifier · 2024</span></li>
+    <li><b>Hi-MCM</b><span>First Prize · 500+ teams</span></li>
+    <li><b>LAMDA, NJU</b><span>ML research assistant</span></li>
+    <li><b>Solid Ground</b><span>Data analyst</span></li>
   </ul>
 </div>
 
@@ -285,7 +282,7 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
 <section class="impact" id="impact">
   <div class="wrap">
     <div class="impact-head reveal">
-      <div><h2 data-i="impTitle">Impact, in numbers</h2><p data-i="impSub">Pick a role to see what it added up to.</p></div>
+      <div><h2>Impact, in numbers</h2><p>Pick a role to see what it added up to.</p></div>
       <div class="tabs" role="tablist" id="impTabs"></div>
     </div>
     <div class="stats" id="impStats" aria-live="polite"></div>
@@ -293,8 +290,8 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
 </section>
 <section class="block" id="work">
   <div class="wrap">
-    <div class="sh reveal"><span class="n">01</span><h2 data-i="nWork">Work</h2></div>
-    <p class="sub reveal"><span data-i="projects">Projects</span><b id="projCount">6</b></p>
+    <div class="sh reveal"><span class="n">01</span><h2>Work</h2></div>
+    <p class="sub reveal"><span>Projects</span><b id="projCount">6</b></p>
     <div class="grid" id="grid">
 
       <article class="card reveal">
@@ -309,10 +306,10 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
           </svg>
         </div>
         <div class="cb">
-          <span class="yr">2026 · <span data-i="analysis">Analysis</span></span>
-          <h3><a href="/ga4-funnel-analysis/dashboard/" target="_blank" rel="noopener" data-i="fTitle">E-commerce Funnel &amp; Retention ↗</a></h3>
-          <p data-i="fDesc">4.3M GA4 events from Google's Merchandise Store: conversion funnel, weekly cohort retention, first- vs last-touch attribution and RFM segments in SQL, ending in three fixes ranked by revenue impact, each with an A/B test design.</p>
-          <div class="links"><a href="/ga4-funnel-analysis/dashboard/" target="_blank" rel="noopener" data-i="dash">Dashboard</a><a href="https://github.com/xitong-eloise-he/ga4-funnel-analysis" target="_blank" rel="noopener" data-i="code">Code</a></div>
+          <span class="yr">2026 · <span>Analysis</span></span>
+          <h3><a href="/ga4-funnel-analysis/dashboard/" target="_blank" rel="noopener">E-commerce Funnel &amp; Retention ↗</a></h3>
+          <p>4.3M GA4 events from Google's Merchandise Store: conversion funnel, weekly cohort retention, first- vs last-touch attribution and RFM segments in SQL, ending in three fixes ranked by revenue impact, each with an A/B test design.</p>
+          <div class="links"><a href="/ga4-funnel-analysis/dashboard/" target="_blank" rel="noopener">Dashboard</a><a href="https://github.com/xitong-eloise-he/ga4-funnel-analysis" target="_blank" rel="noopener">Code</a></div>
           <div class="tags"><span>SQL</span><span>DuckDB</span><span>Window functions</span><span>A/B testing</span></div>
         </div>
       </article>
@@ -320,10 +317,10 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
       <article class="card reveal">
         <div class="thumb" style="background:#2b2a33"><img src="img/duolingo-churn.jpg" alt="Duolingo owl crying on the sidewalk as users walk away" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:40% 55%;display:block"></div>
         <div class="cb">
-          <span class="yr">2026 · <span data-i="product">Product</span></span>
-          <h3><a href="/app-review-insights/report/" target="_blank" rel="noopener" data-i="rTitle">Why Duolingo Users Leave ↗</a></h3>
-          <p data-i="rDesc">174k Google Play reviews of Duolingo and four competitors, with a stratified sample tagged by an LLM for pain points and switching intent. Tracks complaints by release, maps where users go, and ends in a full PRD with metrics and an experiment plan.</p>
-          <div class="links"><a href="/app-review-insights/report/" target="_blank" rel="noopener" data-i="report">Report</a><a href="https://github.com/xitong-eloise-he/app-review-insights/blob/main/docs/PRD.md" target="_blank" rel="noopener">PRD</a><a href="https://github.com/xitong-eloise-he/app-review-insights" target="_blank" rel="noopener" data-i="code">Code</a></div>
+          <span class="yr">2026 · <span>Product</span></span>
+          <h3><a href="/app-review-insights/report/" target="_blank" rel="noopener">Why Duolingo Users Leave ↗</a></h3>
+          <p>174k Google Play reviews of Duolingo and four competitors, with a stratified sample tagged by an LLM for pain points and switching intent. Tracks complaints by release, maps where users go, and ends in a full PRD with metrics and an experiment plan.</p>
+          <div class="links"><a href="/app-review-insights/report/" target="_blank" rel="noopener">Report</a><a href="https://github.com/xitong-eloise-he/app-review-insights/blob/main/docs/PRD.md" target="_blank" rel="noopener">PRD</a><a href="https://github.com/xitong-eloise-he/app-review-insights" target="_blank" rel="noopener">Code</a></div>
           <div class="tags"><span>Python</span><span>Claude API</span><span>Web scraping</span><span>Product strategy</span></div>
         </div>
       </article>
@@ -343,9 +340,9 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
         </div>
         <div class="cb">
           <span class="yr">2026</span>
-          <h3><a href="/gomoku/" target="_blank" rel="noopener" data-i="gTitle">Gomoku ↗</a></h3>
-          <p data-i="gDesc">Five-in-a-row in the browser: play a bot with three difficulty levels, a friend on the same screen, or someone on another laptop through a shareable room link.</p>
-          <div class="links"><a href="/gomoku/" target="_blank" rel="noopener" data-i="play">Play</a><a href="https://github.com/xitong-eloise-he/gomoku" target="_blank" rel="noopener" data-i="code">Code</a></div>
+          <h3><a href="/gomoku/" target="_blank" rel="noopener">Gomoku ↗</a></h3>
+          <p>Five-in-a-row in the browser: play a bot with three difficulty levels, a friend on the same screen, or someone on another laptop through a shareable room link.</p>
+          <div class="links"><a href="/gomoku/" target="_blank" rel="noopener">Play</a><a href="https://github.com/xitong-eloise-he/gomoku" target="_blank" rel="noopener">Code</a></div>
           <div class="tags"><span>JavaScript</span><span>Canvas</span><span>MQTT</span><span>Game AI</span></div>
         </div>
       </article>
@@ -374,9 +371,9 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
         </div>
         <div class="cb">
           <span class="yr">2026</span>
-          <h3><a href="/sudoku/" target="_blank" rel="noopener" data-i="sTitle">Sudoku ↗</a></h3>
-          <p data-i="sDesc">Puzzles graded by the solving techniques they actually require, from singles up to forcing chains, with a hint button that explains the full reasoning behind the next step.</p>
-          <div class="links"><a href="/sudoku/" target="_blank" rel="noopener" data-i="play">Play</a><a href="https://github.com/xitong-eloise-he/sudoku" target="_blank" rel="noopener" data-i="code">Code</a></div>
+          <h3><a href="/sudoku/" target="_blank" rel="noopener">Sudoku ↗</a></h3>
+          <p>Puzzles graded by the solving techniques they actually require, from singles up to forcing chains, with a hint button that explains the full reasoning behind the next step.</p>
+          <div class="links"><a href="/sudoku/" target="_blank" rel="noopener">Play</a><a href="https://github.com/xitong-eloise-he/sudoku" target="_blank" rel="noopener">Code</a></div>
           <div class="tags"><span>JavaScript</span><span>Backtracking</span><span>Constraint solving</span></div>
         </div>
       </article>
@@ -385,9 +382,9 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
         <div class="thumb" style="background:#0f172a"><img src="img/treehole-cover.jpg" alt="Treehole: an anonymous, bilingual space to share what weighs on you" loading="lazy" style="width:100%;height:100%;object-fit:contain;display:block"></div>
         <div class="cb">
           <span class="yr">2026</span>
-          <h3><a href="/treehole/" target="_blank" rel="noopener" data-i="tTitle">Treehole ↗</a></h3>
-          <p data-i="tDesc">A bilingual anonymous peer-support community: posts, comments, topic browsing and one-to-one anonymous chats, with safety built in: database permission rules, report/block flows, an admin moderation panel, rate limits and crisis hotlines.</p>
-          <div class="links"><a href="/treehole/" target="_blank" rel="noopener" data-i="visit">Visit</a><a href="https://github.com/xitong-eloise-he/treehole" target="_blank" rel="noopener" data-i="code">Code</a></div>
+          <h3><a href="/treehole/" target="_blank" rel="noopener">Treehole ↗</a></h3>
+          <p>A bilingual anonymous peer-support community: posts, comments, topic browsing and one-to-one anonymous chats, with safety built in: database permission rules, report/block flows, an admin moderation panel, rate limits and crisis hotlines.</p>
+          <div class="links"><a href="/treehole/" target="_blank" rel="noopener">Visit</a><a href="https://github.com/xitong-eloise-he/treehole" target="_blank" rel="noopener">Code</a></div>
           <div class="tags"><span>JavaScript</span><span>Supabase</span><span>PostgreSQL</span><span>Auth</span></div>
         </div>
       </article>
@@ -395,9 +392,9 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
       <article class="card reveal">
         <div class="thumb" style="background:#fff"><img src="img/lamda-logo.png" alt="LAMDA: Learning And Mining from DatA, Nanjing University" loading="lazy" style="width:78%;height:78%;object-fit:contain;display:block"></div>
         <div class="cb">
-          <span class="yr">2026 · <span data-i="research">Research</span></span>
-          <h3 data-i="lTitle">Learnware Benchmark</h3>
-          <p data-i="lDesc">At Nanjing University's LAMDA group: a benchmark for finding and reusing pre-trained models. 30 base models across 10 UCI/OpenML datasets, statistical specifications for each, and 4 identification baselines compared on accuracy, runtime and reuse performance.</p>
+          <span class="yr">2026 · <span>Research</span></span>
+          <h3>Learnware Benchmark</h3>
+          <p>At Nanjing University's LAMDA group: a benchmark for finding and reusing pre-trained models. 30 base models across 10 UCI/OpenML datasets, statistical specifications for each, and 4 identification baselines compared on accuracy, runtime and reuse performance.</p>
           <div class="tags"><span>Python</span><span>scikit-learn</span><span>XGBoost</span><span>Benchmarking</span></div>
         </div>
       </article>
@@ -408,28 +405,28 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
 
 <section class="block" id="about" style="background:linear-gradient(135deg,#f2f0e6 0%,#f5f5f1 45%,#e8edf3 100%);border-block:1px solid var(--line)">
   <div class="wrap">
-    <div class="sh reveal"><span class="n">02</span><h2 data-i="nAbout">About</h2></div>
+    <div class="sh reveal"><span class="n">02</span><h2>About</h2></div>
     <div class="about">
-      <div class="reveal" data-i="aboutText">
+      <div class="reveal">
         <p>Hi! I'm Eloise (Xitong He), a student at the University of Washington with an intended major in Statistics &amp; Informatics, expected to graduate in 2029 (GPA 3.66).</p>
         <p>I'm a data analyst at Solid Ground, a Seattle nonprofit, where I turn housing service records into insights and dashboards that help place people in homes. This past summer I worked as a research assistant in Prof. Zhi-Hua Zhou's LAMDA group at Nanjing University, building a benchmark for reusing machine-learning models.</p>
         <p>I've also spent years teaching — calculus, statistics and TOEFL — and I enjoy explaining ideas clearly. Outside of data, I design clothing inspired by ethnic minority cultures, and one of my series was published in a French fashion magazine.</p>
       </div>
       <aside class="facts reveal">
-        <h4 data-i="tools">Languages &amp; Databases</h4>
+        <h4>Languages &amp; Databases</h4>
         <div class="chips"><span>Python</span><span>SQL</span><span>R</span><span>JavaScript</span><span>PostgreSQL</span><span>DuckDB</span><span>BigQuery</span><span>Supabase</span></div>
-        <h4 data-i="dataviz">Data &amp; Analytics</h4>
+        <h4>Data &amp; Analytics</h4>
         <div class="chips"><span>Funnels &amp; cohorts</span><span>Attribution</span><span>RFM</span><span>A/B testing</span><span>Regression</span><span>pandas</span><span>Tableau</span><span>Power BI</span><span>Excel</span></div>
-        <h4 data-i="aiLlm">AI / LLM</h4>
+        <h4>AI / LLM</h4>
         <div class="chips"><span>Claude API</span><span>Structured outputs</span><span>LLM text classification</span><span>scikit-learn</span><span>XGBoost</span></div>
-        <h4 data-i="fw">Frameworks &amp; Tools</h4>
+        <h4>Frameworks &amp; Tools</h4>
         <div class="chips"><span>FastAPI</span><span>Node.js</span><span>React</span><span>Git/GitHub</span><span>GitHub Actions</span><span>Docker</span><span>AWS</span></div>
-        <h4 data-i="collab">Product &amp; Program</h4>
+        <h4>Product &amp; Program</h4>
         <div class="chips"><span>PRDs</span><span>Competitive analysis</span><span>Experiment design</span><span>User interviews</span><span>Notion</span><span>Asana</span></div>
-        <h4 data-i="design">Design</h4>
+        <h4>Design</h4>
         <div class="chips"><span>Adobe Illustrator</span><span>Procreate</span></div>
-        <h4 data-i="langs">Languages</h4>
-        <div class="chips"><span data-i="zh">Mandarin (native)</span><span data-i="en">English (fluent)</span></div>
+        <h4>Languages</h4>
+        <div class="chips"><span>Mandarin (native)</span><span>English (fluent)</span></div>
       </aside>
     </div>
   </div>
@@ -437,8 +434,8 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
 
 <section class="block" id="experience">
   <div class="wrap">
-    <div class="sh reveal"><span class="n">03</span><h2 data-i="nExp">Experience</h2></div>
-    <div data-i="expBody">
+    <div class="sh reveal"><span class="n">03</span><h2>Experience</h2></div>
+    <div>
     <p class="sub">Research &amp; Data</p>
     <div class="tl">
       <div class="item">
@@ -519,10 +516,10 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
 
 <section class="block" id="contact" style="padding-top:24px">
   <div class="wrap">
-    <div class="sh reveal"><span class="n">04</span><h2 data-i="nContact">Contact</h2></div>
+    <div class="sh reveal"><span class="n">04</span><h2>Contact</h2></div>
     <div class="contact reveal">
-      <h3 data-i="cTitle">Let's talk</h3>
-      <p data-i="cDesc">Open to internships, collaborations, or just a chat about something you're building.</p>
+      <h3>Let's talk</h3>
+      <p>Open to internships, collaborations, or just a chat about something you're building.</p>
       <div class="cta">
         <a class="btn primary" href="mailto:eloisehe8@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>eloisehe8@gmail.com</a>
         <a class="btn" href="https://github.com/xitong-eloise-he" target="_blank" rel="noopener">GitHub</a>
@@ -536,77 +533,6 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
 <footer>© <span id="yr">2026</span> Eloise He</footer>
 
 <script>
-const ZH = {
-  nWork:"作品", nAbout:"关于", nExp:"经历", nContact:"联系",
-  pill:"华盛顿大学 统计学 &amp; 信息学 · 2029 届", role:"统计学学生 &amp; 数据分析师",
-  lede:"我用数据回答真实的问题——从西雅图非营利机构的<mark class=\"hl\">住房服务缺口</mark>，到科研中的<mark class=\"hl\">机器学习模型复用</mark>评测。课余我也做一些小而精致、真正能用的网页应用。主要使用 <mark class=\"hl\">Python、R、SQL</mark> 和 Tableau。",
-  st1:"📊 数据分析 @ Solid Ground", st2:"🔬 南京大学 LAMDA", st3:"✏️ 服装设计师",
-  h1:"资格 · 2024", h2:"一等奖 · 500+ 支队伍", h3:"机器学习科研助理", h4:"数据分析师",
-  impTitle:"用数字说话", impSub:"选一段经历，看看它带来了什么。",
-  research:"科研", lTitle:"学件基准评测",
-  lDesc:"在南京大学 LAMDA 组完成：为预训练模型的查找与复用搭建评测基准。在 10 个 UCI/OpenML 数据集上训练 30 个基模型并为每个生成统计规约，比较 4 种识别基线方法的准确率、运行时间和复用效果。",
-  aboutText:`<p>你好！我是 Eloise（Xitong He），华盛顿大学学生，意向专业为统计学与信息学，预计 2029 年毕业（GPA 3.66）。</p>
-<p>我目前在西雅图非营利机构 Solid Ground 担任数据分析师，把住房服务记录变成帮助安置的分析和仪表盘。今年夏天我在南京大学周志华教授的 LAMDA 组做科研助理，搭建机器学习模型复用的评测基准。</p>
-<p>我也做了几年家教——微积分、统计和托福，喜欢把概念讲清楚。数据之外，我还设计以少数民族文化为灵感的服装，其中一个系列刊登在法国时尚杂志上。</p>`,
-  dataviz:"数据分析", collab:"产品与项目", design:"设计", aiLlm:"AI / 大模型", fw:"框架与工具",
-  expBody:`<p class="sub">科研与数据</p>
-<div class="tl">
-<div class="item"><div class="when">2026.01 – 至今 · 西雅图</div><h3>数据分析师 · <span>Solid Ground</span></h3><ul>
-<li>用 Python/SQL 自动化数据清洗并培训同事，让 6 人住房团队的月度报告时间缩短 30%。</li>
-<li>分析 1,000+ 条转介记录，发现家庭和老人等待过久、部分转介中途流失；建议促成了个案经理的重新分配和新的跟进环节，支持 200+ 人获得住房安置。</li>
-<li>访谈 8 位员工梳理需求，搭建 Tableau 仪表盘（安置率、等待时长），替代 3 个项目团队的手工报表，用于标记优先个案并向管理层和资助方汇报。</li></ul></div>
-<div class="item"><div class="when">2026.06 – 2026.09 · 南京</div><h3>科研助理 · <span>南京大学 LAMDA 组</span></h3><ul>
-<li>与 2 位导师对齐里程碑，在 12 周内完成覆盖 10 个数据集、30 个模型的学件基准评测。</li>
-<li>运行 120 组实验比较 4 种识别基线方法，准确率与运行时间的结论被定为该基准的默认方法。</li></ul></div>
-<div class="item"><div class="when">2022.06 – 2025.04 · 南京</div><h3>研究助理、副社长 · <span>民族文化研究社</span></h3><ul>
-<li>用 Excel 收集和分析新疆少数民族文化调查数据。</li>
-<li>担任副社长期间，用调查数据策划跨文化活动，学生参与度提升 30%。</li></ul></div>
-</div>
-<p class="sub" style="margin-top:44px">教学</p>
-<div class="tl">
-<div class="item"><div class="when">2024.06 – 2026.08 · 南京</div><h3>托福老师 · <span>独立执教</span></h3><ul>
-<li>制定个性化学习计划并每周跟踪进度，帮助 20 名学生托福平均提高 15 分。</li>
-<li>独自运营辅导项目，负责排课、课程设计和客户沟通，靠口碑转介同时带到 8 名学生。</li></ul></div>
-<div class="item"><div class="when">2023.09 – 2025.06 · 南京</div><h3>微积分与统计朋辈辅导 · <span>学业支持项目</span></h3><ul>
-<li>由老师选拔，通过一对一和小组辅导帮助 30+ 名同学备考，其中 80% 成绩提高。</li></ul></div>
-</div>
-<p class="sub" style="margin-top:44px">教育与奖项</p>
-<div class="tl">
-<div class="item"><div class="when">预计 2029.06 · 西雅图</div><h3>统计学与信息学（意向专业） · <span>华盛顿大学</span></h3><ul>
-<li>GPA 3.66。课程：信息学基础、数据科学导论、统计推理、数据编程、矩阵代数。</li></ul></div>
-<div class="item"><div class="when">2025</div><h3>一等奖 · <span>Global Hi-MCM 国际数学建模竞赛</span></h3><ul>
-<li>在 500+ 支国际队伍中获奖，用统计建模解决现实问题。</li></ul></div>
-<div class="item"><div class="when">2025</div><h3>全国决赛 · <span>CTB 数学建模竞赛</span></h3><ul>
-<li>使用 Python 和 R 完成优化与建模任务。</li></ul></div>
-<div class="item"><div class="when">2024</div><h3>AIME 资格 · <span>美国数学邀请赛（MAA）</span></h3><ul>
-<li>凭借 AMC 10/12 的优异成绩获得仅限受邀者参加的 AIME 资格。</li></ul></div>
-<div class="item"><div class="when">2024 – 2025</div><h3>独立设计师</h3><ul>
-<li>用 Adobe Illustrator 和 Procreate 设计以少数民族文化为灵感的原创服装系列，刊登于法国时尚杂志 <i>L'attirance</i>。</li></ul></div>
-</div>`,
-  seeWork:"看看作品", resume:"下载简历", nResume:"简历", email:"邮箱", projects:"项目",
-  gTitle:"五子棋 ↗", gDesc:"浏览器里的五子棋：可以和三档难度的机器人下，可以和朋友同屏对弈，也可以用房间链接和另一台电脑上的人联机。",
-  sTitle:"数独 ↗", sDesc:"按解题所需的技巧给题目分级，从唯一数一直到强制链；点提示会讲清楚下一步的完整推理。",
-  tTitle:"树洞 ↗", tDesc:"中英双语的匿名互助社区：发帖、评论、按话题浏览、一对一匿名私聊；内置安全机制，包括数据库权限规则、举报/屏蔽、管理员审核后台、频率限制和心理危机热线。",
-  play:"开始玩", code:"源代码", visit:"访问", dash:"看仪表盘", report:"看报告", analysis:"数据分析", product:"产品",
-  fTitle:"电商漏斗与留存分析 ↗", fDesc:"基于 Google 商品店 430 万条 GA4 事件，用 SQL 做转化漏斗、周留存矩阵、首次/末次触点归因和 RFM 分群，最后给出按收入影响排序的三条改进建议，每条都附 A/B 实验设计。",
-  rTitle:"Duolingo 用户为什么流失 ↗", rDesc:"抓取 Duolingo 及四个竞品的 17.4 万条 Google Play 评论，用 LLM 给分层样本打痛点和流失意向标签，按版本追踪抱怨变化、找出用户流向，最后写成一份含指标和实验计划的完整 PRD。",
-  tools:"编程语言与数据库", langs:"语言", en:"英语（流利）", zh:"普通话（母语）",
-  cTitle:"聊聊吧", cDesc:"欢迎实习机会、合作，或者只是聊聊你在做的东西。"
-};
-const EN = {};
-document.querySelectorAll('[data-i]').forEach(el => { if (!(el.dataset.i in EN)) EN[el.dataset.i] = el.innerHTML; });
-let lang = 'en';
-try { lang = localStorage.getItem('site-lang') || 'en'; } catch (e) {}
-function apply() {
-  const d = lang === 'zh' ? ZH : EN;
-  document.querySelectorAll('[data-i]').forEach(el => { const v = d[el.dataset.i]; el.innerHTML = v == null ? EN[el.dataset.i] : v; });
-  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
-  document.getElementById('lang').textContent = lang === 'zh' ? 'EN' : '中文';
-  if (window.renderRepos) window.renderRepos();
-  if (window.renderStats) window.renderStats();
-}
-document.getElementById('lang').onclick = () => { lang = lang === 'zh' ? 'en' : 'zh'; try { localStorage.setItem('site-lang', lang); } catch (e) {} apply(); };
-apply();
 document.getElementById('yr').textContent = new Date().getFullYear();
 
 /* ---- GitHub sync: new public repos appear in Work automatically ---- */
@@ -626,7 +552,7 @@ document.getElementById('yr').textContent = new Date().getFullYear();
   const hash = t => [...t].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 
   function card(r) {
-    const zh = lang === 'zh', [c1, c2] = PALETTE[hash(r.name) % PALETTE.length];
+    const [c1, c2] = PALETTE[hash(r.name) % PALETTE.length];
     const site = r.homepage && /^https?:\/\//.test(r.homepage) ? r.homepage : (r.has_pages ? `https://${USER}.github.io/${r.name}/` : '');
     const tags = [r.language, ...(r.topics || []).filter(t => t !== HIDE_TOPIC)].filter(Boolean).slice(0, 5);
     const fresh = Date.now() - new Date(r.created_at) < 30 * 864e5;
@@ -636,8 +562,8 @@ document.getElementById('yr').textContent = new Date().getFullYear();
       <div class="cb">
         <span class="yr">${new Date(r.created_at).getFullYear()}</span>
         <h3><a href="${esc(main)}" target="_blank" rel="noopener">${esc(pretty(r.name))} ↗</a></h3>
-        <p>${esc(r.description || (zh ? '还没有简介。' : 'No description yet.'))}</p>
-        <div class="links">${site ? `<a href="${esc(site)}" target="_blank" rel="noopener">${zh ? '访问' : 'Visit'}</a>` : ''}<a href="${esc(r.html_url)}" target="_blank" rel="noopener">${zh ? '源代码' : 'Code'}</a></div>
+        <p>${esc(r.description || 'No description yet.')}</p>
+        <div class="links">${site ? `<a href="${esc(site)}" target="_blank" rel="noopener">Visit</a>` : ''}<a href="${esc(r.html_url)}" target="_blank" rel="noopener">Code</a></div>
         ${tags.length ? `<div class="tags">${tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>` : ''}
       </div></article>`;
   }
@@ -661,21 +587,21 @@ document.getElementById('yr').textContent = new Date().getFullYear();
 /* ---- Impact numbers ---- */
 (function () {
   const DATA = [
-    { en: 'Solid Ground', zh: 'Solid Ground', s: [
-      { v: 1000, suf: '+', en: 'referral records analyzed', zh: '条转介记录分析' },
-      { v: 200, suf: '+', en: 'people supported in housing placement', zh: '人获得住房安置支持' },
-      { v: 30, suf: '%', en: 'less monthly reporting time', zh: '月度报告时间缩短' },
-      { v: 3, en: 'program teams on live dashboards', zh: '个项目团队用上实时仪表盘' } ] },
-    { en: 'LAMDA research', zh: 'LAMDA 科研', s: [
-      { v: 10, en: 'datasets benchmarked', zh: '个数据集' },
-      { v: 30, en: 'models trained', zh: '个模型' },
-      { v: 120, en: 'experiments run', zh: '组实验' },
-      { v: 4, en: 'baselines compared', zh: '种基线方法对比' } ] },
-    { en: 'Teaching', zh: '教学', s: [
-      { v: 20, en: 'TOEFL students tutored', zh: '名托福学生' },
-      { v: 15, pre: '+', en: 'average TOEFL point gain', zh: '托福平均提分' },
-      { v: 30, suf: '+', en: 'peers tutored in calc & stats', zh: '名同学接受微积分与统计辅导' },
-      { v: 80, suf: '%', en: 'of those peers raised their grades', zh: '的同学成绩提高' } ] }
+    { en: 'Solid Ground', s: [
+      { v: 1000, suf: '+', en: 'referral records analyzed' },
+      { v: 200, suf: '+', en: 'people supported in housing placement' },
+      { v: 30, suf: '%', en: 'less monthly reporting time' },
+      { v: 3, en: 'program teams on live dashboards' } ] },
+    { en: 'LAMDA research', s: [
+      { v: 10, en: 'datasets benchmarked' },
+      { v: 30, en: 'models trained' },
+      { v: 120, en: 'experiments run' },
+      { v: 4, en: 'baselines compared' } ] },
+    { en: 'Teaching', s: [
+      { v: 20, en: 'TOEFL students tutored' },
+      { v: 15, pre: '+', en: 'average TOEFL point gain' },
+      { v: 30, suf: '+', en: 'peers tutored in calc & stats' },
+      { v: 80, suf: '%', en: 'of those peers raised their grades' } ] }
   ];
   const tabs = document.getElementById('impTabs'), box = document.getElementById('impStats');
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -688,17 +614,16 @@ document.getElementById('yr').textContent = new Date().getFullYear();
       el.textContent = pre + fmt(Math.round(to * e)) + suf; if (k < 1) requestAnimationFrame(step); })(t0);
   }
   function show(i) {
-    cur = i; const zh = lang === 'zh';
+    cur = i;
     tabs.querySelectorAll('button').forEach((b, j) => b.setAttribute('aria-selected', j === i));
-    box.innerHTML = DATA[i].s.map(x => `<div class="stat"><div class="v">0</div><div class="l">${zh ? x.zh : x.en}</div></div>`).join('');
+    box.innerHTML = DATA[i].s.map(x => `<div class="stat"><div class="v">0</div><div class="l">${x.en}</div></div>`).join('');
     box.querySelectorAll('.stat').forEach((el, j) => {
       const x = DATA[i].s[j]; count(el.querySelector('.v'), x.v, x.pre || '', x.suf || '');
       requestAnimationFrame(() => el.style.setProperty('--w', seen ? (0.35 + 0.65 * (j + 1) / 4) : 0));
     });
   }
   window.renderStats = function () {
-    const zh = lang === 'zh';
-    tabs.innerHTML = DATA.map((d, j) => `<button role="tab" aria-selected="${j === cur}">${zh ? d.zh : d.en}</button>`).join('');
+    tabs.innerHTML = DATA.map((d, j) => `<button role="tab" aria-selected="${j === cur}">${d.en}</button>`).join('');
     tabs.querySelectorAll('button').forEach((b, j) => b.onclick = () => show(j));
     show(cur);
   };
