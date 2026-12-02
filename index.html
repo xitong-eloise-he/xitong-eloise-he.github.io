@@ -291,7 +291,7 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
 <section class="block" id="work">
   <div class="wrap">
     <div class="sh reveal"><span class="n">01</span><h2>Work</h2></div>
-    <p class="sub reveal"><span>Projects</span><b id="projCount">6</b></p>
+    <p class="sub reveal"><span>Projects</span><b id="projCount">7</b></p>
     <div class="grid" id="grid">
 
       <article class="card reveal">
@@ -322,6 +322,29 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
           <p>174k Google Play reviews of Duolingo and four competitors, with a stratified sample tagged by an LLM for pain points and switching intent. Tracks complaints by release, maps where users go, and ends in a full PRD with metrics and an experiment plan.</p>
           <div class="links"><a href="/app-review-insights/report/" target="_blank" rel="noopener">Report</a><a href="https://github.com/xitong-eloise-he/app-review-insights/blob/main/docs/PRD.md" target="_blank" rel="noopener">PRD</a><a href="https://github.com/xitong-eloise-he/app-review-insights" target="_blank" rel="noopener">Code</a></div>
           <div class="tags"><span>Python</span><span>Claude API</span><span>Web scraping</span><span>Product strategy</span></div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="thumb" style="background:#0D1B2A">
+          <svg viewBox="0 0 320 180" aria-hidden="true">
+            <defs><linearGradient id="lzSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D1B2A"/><stop offset="1" stop-color="#415A77"/></linearGradient></defs>
+            <rect width="320" height="180" fill="url(#lzSky)"/>
+            <g fill="#e0e1dd"><circle cx="30" cy="24" r="1.2"/><circle cx="92" cy="40" r="1"/><circle cx="160" cy="18" r="1.3"/><circle cx="268" cy="30" r="1"/><circle cx="300" cy="70" r="1"/><circle cx="58" cy="78" r="1"/></g>
+            <circle cx="276" cy="26" r="10" fill="#f2f0e6"/>
+            <path d="M0 180v-30h26v-14h20v20h24v-28h22v34h30v-18h24v36Z M166 180v-26h28v-14h22v22h30v-12h22v16h52v14Z" fill="#0a1424"/>
+            <line x1="118" y1="164" x2="214" y2="66" stroke="#C2553A" stroke-width="2.5"/>
+            <line x1="118" y1="164" x2="214" y2="66" stroke="#C2553A" stroke-width="9" opacity=".25"/>
+            <circle cx="214" cy="66" r="13" fill="#C2553A" opacity=".3"/>
+            <path d="M190 62 236 56 240 60 226 64 236 74 230 75 216 66 202 68 198 72 194 72 197 66Z" fill="#e0e1dd"/>
+          </svg>
+        </div>
+        <div class="cb">
+          <span class="yr">2026 · <span>Analysis · Team</span></span>
+          <h3><a href="https://eloisehe.here/lasers-in-the-night-sky/Final_proj_laser_dashboard.html" target="_blank" rel="noopener">Lasers in the Night Sky ↗</a></h3>
+          <p>A four-person INFO 201 project joining FAA laser-strike reports with BTS flight data for December 2025. It normalizes strikes per 10,000 flights by state, fits a regression of strikes against flight volume, and finds that traffic predicts where strikes happen but not when they do.</p>
+          <div class="links"><a href="https://eloisehe.here/lasers-in-the-night-sky/Final_proj_laser_dashboard.html" target="_blank" rel="noopener">Dashboard</a><a href="https://github.com/xitong-eloise-he/lasers-in-the-night-sky" target="_blank" rel="noopener">Code</a></div>
+          <div class="tags"><span>R</span><span>Quarto</span><span>ggplot2</span><span>Linear regression</span></div>
         </div>
       </article>
 
@@ -539,7 +562,7 @@ document.getElementById('yr').textContent = new Date().getFullYear();
 (function () {
   const USER = 'xitong-eloise-he';
   // Repos already shown as hand-made cards above, plus this site's own repo.
-  const SKIP = new Set(['gomoku', 'sudoku', 'treehole', 'ga4-funnel-analysis', 'app-review-insights', USER + '.github.io']);
+  const SKIP = new Set(['gomoku', 'sudoku', 'treehole', 'ga4-funnel-analysis', 'app-review-insights', 'lasers-in-the-night-sky', USER + '.github.io']);
   const HIDE_TOPIC = 'hide-from-site';   // add this topic on GitHub to keep a repo off the site
   const PALETTE = [['#e3e5e0','#c9c5aa'], ['#e3e8ee','#7f95ae'], ['#e6e3d3','#c9c5aa'], ['#e6e3d3','#B3AF8F'], ['#e0e1dd','#9fb0c4']];
   const CACHE = 'gh-repos-v1';
