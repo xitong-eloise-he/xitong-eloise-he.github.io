@@ -14,33 +14,33 @@
 <meta name="twitter:card" content="summary">
 <meta property="og:image" content="https://eloisehe.here/photo.jpg">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#F5F1EA" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#171A16" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F4F1E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121311" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23FF1F8E'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='white' text-anchor='middle'%3EEH%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Eloise He","alternateName":"Xitong He","url":"https://eloisehe.here/","jobTitle":"Data Analyst","affiliation":{"@type":"CollegeOrUniversity","name":"University of Washington"},"sameAs":["https://github.com/xitong-eloise-he","https://www.linkedin.com/in/xitong-he-2061763b2/"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
 <style>
-/* Layout after the reference the user picked; sage palette per user: oat ground, sage green card, headings and buttons, bold Poppins. Body text stays dark for readability. */
+/* Black, cream and neon lime (user's pick): cream ground, black profile card, lime used as a highlighter and on buttons, never as text on cream. */
 :root{
-  --bg:#F5F1EA; --panel:#FFFDF9; --soft:#ECE8DF;
-  --ink:#2A2D27; --body:#474A43; --muted:#767970; --line:#E1DCD1;
-  --violet:#5F7059; --violet-deep:#4A5945; --violet-soft:#E7ECE3; --on-violet:#FFFFFF; --on-violet-muted:rgba(255,255,255,.75);
-  --pink:#4E5F49; --pink-deep:#3C4A38; --pink-soft:#E3EADF; --block:#DFE5D9;
-  --shadow:0 2px 6px rgba(50,60,45,.05),0 12px 32px rgba(50,60,45,.07);
-  --shadow-hover:0 4px 10px rgba(50,60,45,.07),0 22px 48px rgba(50,60,45,.13);
+  --bg:#F4F1E8; --panel:#FFFDF8; --soft:#EBF0C6;
+  --ink:#121212; --body:#3A3A36; --muted:#6B6A63; --line:#E2DED2;
+  --violet:#151515; --violet-deep:#151515; --violet-soft:#EBF0C6; --on-violet:#FFFFFF; --on-violet-muted:rgba(255,255,255,.72);
+  --pink:#C6EE3E; --pink-deep:#B5DD2C; --pink-soft:#EBF0C6; --block:#D9F0A1; --on-btn:#121212; --hl-text:#55611C;
+  --shadow:0 2px 6px rgba(20,20,20,.05),0 12px 32px rgba(20,20,20,.07);
+  --shadow-hover:0 4px 10px rgba(20,20,20,.07),0 22px 48px rgba(20,20,20,.13);
   --sans:"Poppins",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#171A16; --panel:#1F231D; --soft:#252A23; --ink:#EEF0EA; --body:#C9CDC3; --muted:#959A8E; --line:#333A30;
-  --violet:#6E8167; --violet-deep:#5F7059; --violet-soft:#2A3227; --pink:#6E8167; --pink-deep:#7E9475; --pink-soft:#2A3227; --block:#232A21;
-  --shadow:none; --shadow-hover:0 18px 40px rgba(0,0,0,.45);
+  --bg:#121311; --panel:#1A1C18; --soft:#232720; --ink:#F2F2EA; --body:#CFCFC6; --muted:#8E8F86; --line:#2C2E28;
+  --violet:#1C1E1A; --violet-deep:#1C1E1A; --violet-soft:#232720; --pink:#C6EE3E; --pink-deep:#D4F55E; --pink-soft:#232720; --block:#20251A; --hl-text:#C6EE3E;
+  --shadow:none; --shadow-hover:0 18px 40px rgba(0,0,0,.5);
 }}
 :root[data-theme="dark"]{
-  --bg:#171A16; --panel:#1F231D; --soft:#252A23; --ink:#EEF0EA; --body:#C9CDC3; --muted:#959A8E; --line:#333A30;
-  --violet:#6E8167; --violet-deep:#5F7059; --violet-soft:#2A3227; --pink:#6E8167; --pink-deep:#7E9475; --pink-soft:#2A3227; --block:#232A21;
-  --shadow:none; --shadow-hover:0 18px 40px rgba(0,0,0,.45);
+  --bg:#121311; --panel:#1A1C18; --soft:#232720; --ink:#F2F2EA; --body:#CFCFC6; --muted:#8E8F86; --line:#2C2E28;
+  --violet:#1C1E1A; --violet-deep:#1C1E1A; --violet-soft:#232720; --pink:#C6EE3E; --pink-deep:#D4F55E; --pink-soft:#232720; --block:#20251A; --hl-text:#C6EE3E;
+  --shadow:none; --shadow-hover:0 18px 40px rgba(0,0,0,.5);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
@@ -207,6 +207,78 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;b
   .reach{padding:20px}
   .wrap{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
 }
+
+/* ---- neon lime treatment ---- */
+.btn.pink,.btn.pink:hover{color:var(--on-btn)}
+.btn.pink{box-shadow:0 10px 24px color-mix(in srgb,var(--pink) 40%,transparent)}
+.brand b{color:var(--pink);-webkit-text-stroke:1px var(--ink)}
+h1,h1 .l1 .ch{color:var(--ink)}
+h1>.l1{display:block;width:fit-content;background:linear-gradient(var(--pink),var(--pink)) no-repeat 0 82%/100% .3em}
+.stat .v{display:inline-block;padding-right:.08em;color:var(--ink);background:linear-gradient(var(--pink),var(--pink)) no-repeat 0 88%/100% .32em}
+.stat .k,.xp h4,.skill h3,.head h2,.about h3,.contact h2{color:var(--ink)}
+.head h2,.about h3,.contact h2{text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thickness:.18em;text-underline-offset:.08em;text-decoration-skip-ink:none}
+.where,.yr,.xp-group>h3{color:var(--hl-text)}
+.xp li::marker{color:var(--ink)}
+.info,.reach{box-shadow:8px 8px 0 var(--pink)}
+.tags span{background:var(--soft);color:var(--ink)}
+.card.new .yr::after{background:var(--pink);color:#121212}
+.links a{color:var(--ink);background-image:linear-gradient(var(--pink),var(--pink));background-size:0 .35em;background-position:0 85%}
+.links a:hover{background-size:100% .35em}
+.card h3 a:hover{color:var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  .stat .v{background:none;color:var(--pink)}
+  h1>.l1{background:none}h1 .l1,h1 .l1 .ch{color:var(--pink)}
+  .info{border:1px solid var(--line)}
+  .links a{color:var(--ink)}
+  .card.new .yr::after{color:#121212}
+}}
+:root[data-theme="dark"] .stat .v{background:none;color:var(--pink)}
+:root[data-theme="dark"] h1>.l1{background:none}
+:root[data-theme="dark"] h1 .l1,:root[data-theme="dark"] h1 .l1 .ch{color:var(--pink)}
+
+/* ---- hover polish ---- */
+@media (hover:hover){
+  .btn{position:relative;overflow:hidden;isolation:isolate}
+  .btn.line::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+  .btn.line:hover{color:var(--bg);border-color:var(--ink)}
+  .btn.line:hover::before{transform:scaleX(1)}
+  .nav ul a{position:relative}
+  .nav ul a::after{content:"";position:absolute;left:14px;right:14px;bottom:8px;height:3px;border-radius:2px;background:var(--pink);transform:scaleX(0);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+  .nav ul a:hover::after,.nav ul a.on::after{transform:scaleX(1)}
+  .nav ul a:hover,.nav ul a.on{color:var(--ink)}
+  .skill li{transition:background-color .2s,color .2s,transform .2s}
+  .skill li:hover{background:var(--pink);color:#121212;transform:translateY(-2px)}
+  .xp{position:relative;transition:padding-left .3s ease}
+  .xp::before{content:"";position:absolute;left:0;top:36px;bottom:36px;width:5px;border-radius:3px;background:var(--pink);transform:scaleY(0);transition:transform .3s ease}
+  .xp:hover{padding-left:20px}.xp:hover::before{transform:scaleY(1)}
+  .info .social a,.btn{transition:transform .15s ease,translate .25s cubic-bezier(.2,.7,.2,1),background-color .15s,border-color .15s,color .15s,box-shadow .15s}
+}
+
+/* ---- flowing border on project cards ---- */
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+.card{border:2px solid transparent;background:linear-gradient(var(--panel),var(--panel)) padding-box,linear-gradient(var(--panel),var(--panel)) border-box}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .card:hover{background:linear-gradient(var(--panel),var(--panel)) padding-box,conic-gradient(from var(--ang),var(--pink),var(--ink),var(--pink),var(--block),var(--pink)) border-box;animation:spin 2.4s linear infinite}
+}
+@keyframes spin{to{--ang:360deg}}
+
+/* ---- hero letter hop ---- */
+h1 .ch{display:inline-block;transition:transform .35s cubic-bezier(.3,1.6,.5,1),text-shadow .2s;transition-delay:calc(var(--i)*25ms)}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  h1:hover .ch{transform:translateY(-.12em)}
+  h1 .ch:hover{transform:translateY(-.22em) rotate(-4deg);text-shadow:3px 3px 0 var(--pink)}
+}
+
+/* ---- scroll reveal (only once JS has armed it) ---- */
+@media (prefers-reduced-motion:no-preference){
+  .js-reveal .rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+  .js-reveal .rv.in{opacity:1;transform:none}
+}
+
+/* ---- click ripple ---- */
+.rip{position:absolute;border-radius:50%;background:rgba(0,0,0,.16);transform:scale(0);animation:rip .6s ease-out forwards;pointer-events:none}
+.reach .rip{background:rgba(255,255,255,.3)}
+@keyframes rip{to{transform:scale(4);opacity:0}}
 </style>
 </head>
 <body>
@@ -550,7 +622,7 @@ document.getElementById('yr').textContent = new Date().getFullYear();
   // Repos already shown as hand-made cards above, plus this site's own repo.
   const SKIP = new Set(['gomoku', 'sudoku', 'treehole', 'ga4-funnel-analysis', 'app-review-insights', 'lasers-in-the-night-sky', USER + '.github.io']);
   const HIDE_TOPIC = 'hide-from-site';   // add this topic on GitHub to keep a repo off the site
-  const PALETTE = ['#E7ECE3', '#EDE8DD', '#E2E8DC', '#EEEAE0'];
+  const PALETTE = ['#EBF0C6', '#E9E6DC', '#E2EDB4', '#EEEBE2'];
   const CACHE = 'gh-repos-v1';
   const grid = document.getElementById('grid'), count = document.getElementById('projCount'), stat = document.getElementById('projStat');
   const base = grid.querySelectorAll('article.card').length;
@@ -599,6 +671,53 @@ const spy = new IntersectionObserver(es => es.forEach(e => {
   if (e.isIntersecting) navLinks.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
 }), { rootMargin: '-45% 0px -50% 0px' });
 document.querySelectorAll('section[id]').forEach(s => spy.observe(s));
+
+/* ---- effects: letter hop, scroll reveal, magnetic buttons, ripple ---- */
+(function () {
+  const R = document.documentElement;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
+
+  // split hero title into letters (screen readers get the original text)
+  const h1 = document.querySelector('h1');
+  if (h1) {
+    h1.setAttribute('aria-label', h1.textContent.replace(/\s+/g, ' ').trim());
+    let i = 0;
+    const wrap = s => [...s].map(c => c === ' ' ? ' ' : `<span class="ch" aria-hidden="true" style="--i:${i++}">${c}</span>`).join('');
+    [...h1.childNodes].forEach(n => {
+      if (n.nodeType === 3 && n.textContent.trim()) { const s = document.createElement('span'); s.className = 'l1'; s.innerHTML = wrap(n.textContent); n.replaceWith(s); }
+      else if (n.nodeType === 1) n.innerHTML = wrap(n.textContent);
+    });
+  }
+
+  // scroll reveal
+  if (!still && 'IntersectionObserver' in window) {
+    const els = [...document.querySelectorAll('.info,.stat,.about h3,.about .copy p,.head,.xp,.card,.skill,.reach,.contact .copy')];
+    els.forEach((el, j) => { el.classList.add('rv'); el.style.setProperty('--d', ((j % 4) * 0.07) + 's'); if (el.getBoundingClientRect().top < innerHeight * 0.9) el.classList.add('in'); });
+    R.classList.add('js-reveal');
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+    els.forEach(el => { if (!el.classList.contains('in')) io.observe(el); });
+    // cards added later by the GitHub sync appear immediately
+    new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(n => n.classList && n.classList.add('rv', 'in')))).observe(document.getElementById('grid'), { childList: true });
+  }
+
+  // magnetic buttons
+  if (fine && !still) {
+    document.querySelectorAll('.btn,.info .social a').forEach(b => {
+      b.addEventListener('pointermove', e => { const k = b.getBoundingClientRect(); b.style.translate = `${(e.clientX - k.left - k.width / 2) * .25}px ${(e.clientY - k.top - k.height / 2) * .35}px`; });
+      b.addEventListener('pointerleave', () => { b.style.translate = ''; });
+    });
+  }
+
+  // click ripple
+  if (!still) document.addEventListener('pointerdown', e => {
+    const b = e.target.closest('.btn,.reach a'); if (!b) return;
+    const k = b.getBoundingClientRect(), s = Math.max(k.width, k.height), r = document.createElement('span');
+    r.className = 'rip'; r.style.cssText = `width:${s}px;height:${s}px;left:${e.clientX - k.left - s / 2}px;top:${e.clientY - k.top - s / 2}px`;
+    if (getComputedStyle(b).position === 'static') b.style.position = 'relative';
+    b.style.overflow = 'hidden'; b.appendChild(r); setTimeout(() => r.remove(), 650);
+  });
+})();
 </script>
 </body>
 </html>
