@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Eloise He — Statistics &amp; Informatics Student, Data Analyst</title>
 <meta name="description" content="Eloise (Xitong) He — Statistics &amp; Informatics student at the University of Washington and data analyst. Projects, research, experience and contact.">
 <meta name="author" content="Eloise He">
@@ -13,288 +13,370 @@
 <meta property="og:description" content="Statistics & Informatics at the University of Washington. Data analysis, ML research, and web projects.">
 <meta name="twitter:card" content="summary">
 <meta property="og:image" content="https://eloisehe.here/photo.jpg">
-<meta name="theme-color" content="#FFFFFF">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F6F1E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1A1612" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23FF1F8E'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='white' text-anchor='middle'%3EEH%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Eloise He","alternateName":"Xitong He","url":"https://eloisehe.here/","jobTitle":"Data Analyst","affiliation":{"@type":"CollegeOrUniversity","name":"University of Washington"},"sameAs":["https://github.com/xitong-eloise-he","https://www.linkedin.com/in/xitong-he-2061763b2/"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
 <style>
+/* Layout after the reference the user picked; beige palette per user: cream ground, warm taupe + terracotta, bold Poppins. Body text stays dark for readability. */
 :root{
-  --bg:#FBFBF9; --panel:#FFFFFF; --text:#1B263B; --muted:#66707e; --line:#e6e7e3;
-  --stone:#F4F4F1; --khaki:#B3AF8F; --khaki-soft:#e6e3d3; --slate:#415A77; --navy:#1B263B; --ink:#0D1B2A;
-  --pink:var(--khaki-soft); --pink2:var(--khaki); --greige:var(--navy); --greige-dark:var(--ink);
-  --aqua:#9fb0c4; --aqua-soft:#e3e8ee; --accent:#415A77; --heading:#0D1B2A; --pop:#C2553A; --pop-dark:#a8452d; --pop-soft:rgba(194,85,58,.18); --body:#3b4657;
-  --sans:"Inter","Noto Sans SC",-apple-system,system-ui,sans-serif;
-  --display:"Outfit","Noto Sans SC",-apple-system,system-ui,sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --bg:#F6F1E9; --panel:#FFFCF7; --soft:#EFE7DB;
+  --ink:#2B241D; --body:#4A4239; --muted:#7A7064; --line:#E4DACB;
+  --violet:#7A6448; --violet-deep:#5E4B34; --violet-soft:#EFE5D6; --on-violet:#FFFFFF; --on-violet-muted:rgba(255,255,255,.75);
+  --pink:#C2553A; --pink-deep:#A8452D; --pink-soft:#F5DFD5; --block:#E7DAC6;
+  --shadow:0 2px 6px rgba(70,50,30,.05),0 12px 32px rgba(70,50,30,.07);
+  --shadow-hover:0 4px 10px rgba(70,50,30,.07),0 22px 48px rgba(70,50,30,.13);
+  --sans:"Poppins",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#1A1612; --panel:#221D18; --soft:#29231D; --ink:#F3ECE2; --body:#D2C8BB; --muted:#9C9284; --line:#3A3229;
+  --violet:#C9AE88; --violet-deep:#8C7356; --violet-soft:#332A21; --pink:#E07A5F; --pink-deep:#C9654B; --pink-soft:#3A251E; --block:#2C251E;
+  --shadow:none; --shadow-hover:0 18px 40px rgba(0,0,0,.45);
+}}
+:root[data-theme="dark"]{
+  --bg:#1A1612; --panel:#221D18; --soft:#29231D; --ink:#F3ECE2; --body:#D2C8BB; --muted:#9C9284; --line:#3A3229;
+  --violet:#C9AE88; --violet-deep:#8C7356; --violet-soft:#332A21; --pink:#E07A5F; --pink-deep:#C9654B; --pink-soft:#3A251E; --block:#2C251E;
+  --shadow:none; --shadow-hover:0 18px 40px rgba(0,0,0,.45);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.7 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+h1,h2,h3,h4{color:var(--ink);text-wrap:balance;margin:0}
+.wrap{max-width:1140px;margin:0 auto;padding-left:max(28px,env(safe-area-inset-left));padding-right:max(28px,env(safe-area-inset-right))}
 [hidden]{display:none!important}
+::selection{background:var(--pink-soft);color:var(--ink)}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:16px;top:-48px;z-index:20;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600}
+.skip:focus{top:12px}
 
 /* nav */
-.nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:16px}
-.brand{font-family:var(--display);font-weight:700;font-size:1.05rem;text-decoration:none;color:var(--heading)}
-.nav ul{list-style:none;display:flex;gap:26px;margin:0;padding:0;align-items:center}
-.nav ul a{text-decoration:none;color:var(--muted);font-size:.95rem;padding:6px 0;border-bottom:2px solid transparent}
-.nav ul a:hover,.nav ul a.on{color:var(--heading);border-color:var(--heading)}
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{font-weight:800;font-size:1.25rem;text-decoration:none;color:var(--ink);letter-spacing:-.02em}
+.brand b{color:var(--pink)}
+.nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0;align-items:center}
+.nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;text-decoration:none;color:var(--body);font-size:.95rem;font-weight:500;border-radius:10px;transition:color .15s,background-color .15s}
+.nav ul a:hover,.nav ul a.on{color:var(--violet)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:12px;border:2px solid transparent;text-decoration:none;font-weight:700;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;transition:transform .15s ease,background-color .15s ease,border-color .15s ease,color .15s ease,box-shadow .15s ease}
+.btn svg{width:18px;height:18px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn.pink{background:var(--pink);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--pink) 30%,transparent)}
+.btn.pink:hover{background:var(--pink-deep)}
+.btn.line{border-color:var(--line);background:var(--panel);color:var(--ink);letter-spacing:.02em;text-transform:none;font-weight:600;min-height:52px;padding:0 20px}
+.btn.line:hover{border-color:var(--violet);color:var(--violet)}
 
 /* hero */
-.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse 55% 60% at 10% 15%,rgba(65,90,119,.20),transparent 70%),radial-gradient(ellipse 45% 55% at 92% 25%,rgba(179,175,143,.30),transparent 70%),radial-gradient(ellipse 60% 50% at 65% 105%,rgba(159,176,196,.30),transparent 70%),linear-gradient(180deg,#e9eef4 0%,#f3f4f2 70%,var(--bg) 100%);padding:56px 0 72px}
-.cloud{position:absolute;background:#fff;border-radius:999px;opacity:.85;filter:blur(.3px);animation:drift 60s linear infinite}
-.cloud::before,.cloud::after{content:"";position:absolute;background:#fff;border-radius:50%}
-.cloud::before{width:55%;height:150%;left:14%;bottom:20%}
-.cloud::after{width:40%;height:120%;right:12%;bottom:25%}
-.c1{width:110px;height:38px;top:58px;left:6%}
-.c2{width:140px;height:46px;top:70px;right:9%;animation-duration:80s;animation-direction:reverse}
-.c3{width:80px;height:28px;top:250px;left:72%;animation-duration:70s;opacity:.6}
-@keyframes drift{0%{transform:translateX(0)}50%{transform:translateX(40px)}100%{transform:translateX(0)}}
-.bird{position:absolute;width:14px;height:6px;border:1.6px solid #415A77;border-color:#415A77 transparent transparent;border-radius:50% 50% 0 0;opacity:.7}
-.bird::after{content:"";position:absolute;left:11px;top:-1.6px;width:14px;height:6px;border:1.6px solid #415A77;border-color:#415A77 transparent transparent;border-radius:50% 50% 0 0}
-.avatar{position:relative;width:200px;height:200px;margin:0 auto 40px;border-radius:50%;padding:6px;background:#fff;box-shadow:0 0 0 1px var(--line),0 16px 36px rgba(30,35,45,.12)}
-.avatar>div{width:100%;height:100%;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#fff,var(--pink) 55%,var(--pink2));font:800 3.6rem var(--display);color:#fff;letter-spacing:.02em;text-shadow:0 2px 8px rgba(158,122,122,.35);overflow:hidden}
-.avatar img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
-.pill{display:inline-flex;align-items:center;gap:8px;font:500 .8rem var(--mono);color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 13px}
-.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--pop);box-shadow:0 0 0 3px var(--pop-soft)}
-h1{font-family:var(--display);font-weight:800;font-size:clamp(2.6rem,7vw,4rem);line-height:1.05;margin:20px 0 10px;color:var(--heading);letter-spacing:-.02em}
-.role{font-family:var(--display);font-weight:600;font-size:clamp(1.2rem,3vw,1.55rem);color:var(--accent);margin:0 0 18px}
-.lede{max-width:620px;font-size:1.08rem;color:var(--body);margin:0 0 28px}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:500;font-size:.95rem;padding:11px 18px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--heading);transition:transform .15s,border-color .15s}
-.btn:hover{transform:translateY(-1px);border-color:var(--slate)}
-.btn.primary{background:var(--pop);border-color:var(--pop);color:#fff}
-.btn.primary:hover{background:var(--pop-dark);border-color:var(--pop-dark)}
-.btn svg{width:17px;height:17px}
+.hero{padding:56px 0 96px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:56px;align-items:center}
+h1{font-size:clamp(3rem,6vw,4.6rem);line-height:1.02;font-weight:800;letter-spacing:-.035em;color:var(--violet)}
+h1 span{display:block;color:var(--ink)}
+.role{margin:24px 0 0;font-size:clamp(1.1rem,2vw,1.3rem);font-weight:600;color:var(--ink)}
+.lede{max-width:520px;margin:10px 0 0;font-size:1.04rem;color:var(--body);text-wrap:pretty}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.photo{margin:0;border-radius:28px;overflow:hidden;background:linear-gradient(160deg,var(--violet-soft),var(--pink-soft));aspect-ratio:1/1;box-shadow:var(--shadow)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
 
+/* section heads */
+section.block{padding:96px 0}
+.head{text-align:center;margin:0 auto 56px;max-width:640px}
+.head h2{font-size:clamp(2.4rem,5.4vw,3.6rem);font-weight:800;letter-spacing:-.03em;color:var(--violet);line-height:1.05}
+.head p{margin:16px 0 0;font-size:1.08rem;color:var(--body)}
 
-.hero{padding:130px 0 96px}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:56px;position:relative;z-index:1}
-.portrait{order:2;position:relative;width:330px;height:330px;margin:10px 40px 10px 0}
-.portrait .avatar{width:100%;height:100%;margin:0;z-index:2}
-.hero-text{order:1}
-.hero .lede{font-size:1.15rem;line-height:1.7}
-@media (max-width:860px){
-  .hero-grid{grid-template-columns:1fr;gap:28px}
-  .portrait{order:0;width:210px;height:210px;margin:10px auto 34px}
-  .sticker{font-size:.72rem!important;padding:5px 9px!important}
-  .hi-bar{grid-template-columns:repeat(2,1fr)!important}
-  .hi-bar li:nth-child(2){border-right:0!important}
-  .hi-bar li:nth-child(-n+2){border-bottom:1px solid var(--line)}
-  .stats{grid-template-columns:repeat(2,1fr)!important}
-  .tabs{width:100%;justify-content:space-between}
-  .tabs button{padding:7px 10px;font-size:.8rem}
-}
+/* about: violet info card + stats */
+.about{display:grid;grid-template-columns:minmax(0,370px) minmax(0,1fr);gap:64px;align-items:start}
+.info{background:var(--violet);color:var(--on-violet);border-radius:24px;padding:40px 36px;box-shadow:0 24px 50px color-mix(in srgb,var(--violet) 28%,transparent)}
+.info dl{margin:0;display:grid;gap:22px}
+.info dt{font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--on-violet-muted)}
+.info dd{margin:4px 0 0;font-size:1.08rem;font-weight:500;line-height:1.45;overflow-wrap:anywhere}
+.info dd a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4)}
+.info dd a:hover{border-color:#fff}
+.info .social{display:flex;gap:10px;margin-top:6px}
+.info .social a{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.14);transition:background-color .15s,transform .15s}
+.info .social a:hover{background:rgba(255,255,255,.26);transform:translateY(-2px)}
+.info .social svg{width:20px;height:20px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 40px}
+.stat .k{font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--violet)}
+.stat .v{margin-top:4px;font-size:clamp(2.6rem,5vw,4rem);font-weight:800;line-height:1;letter-spacing:-.03em;color:var(--pink);font-variant-numeric:tabular-nums}
+.stat .l{margin-top:8px;font-size:.88rem;line-height:1.5;color:var(--muted)}
+.about h3{margin:52px 0 0;font-size:clamp(1.6rem,3vw,2.2rem);font-weight:700;letter-spacing:-.02em;line-height:1.2;color:var(--violet)}
+.about .copy p{margin:16px 0 0;font-size:1.02rem}
+.about .copy .btn{margin-top:30px}
 
-.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(27,38,59,.13) 1px,transparent 1.2px);background-size:22px 22px;-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 85%);mask-image:linear-gradient(180deg,#000 0%,transparent 85%);pointer-events:none}
-.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:140px;background:linear-gradient(180deg,rgba(251,251,249,0),var(--bg));pointer-events:none}
-.card,.facts{box-shadow:0 1px 2px rgba(13,27,42,.04),0 6px 18px rgba(13,27,42,.05)}
-#work{background:linear-gradient(180deg,var(--bg),#f4f6f8)}
-#experience{background:radial-gradient(ellipse 40% 30% at 100% 0%,rgba(179,175,143,.16),transparent 70%),radial-gradient(ellipse 40% 35% at 0% 100%,rgba(65,90,119,.10),transparent 70%),var(--bg)}
-/* highlighter */
-mark.hl{color:inherit;padding:0 .12em;margin:0 -.04em;border-radius:.25em .7em .35em .8em;background:linear-gradient(100deg,rgba(194,85,58,0) 0,rgba(194,85,58,.30) 1.5%,rgba(194,85,58,.22) 97%,rgba(194,85,58,0) 100%) no-repeat 0 88%/0% 52%;-webkit-box-decoration-break:clone;box-decoration-break:clone;animation:hl .9s cubic-bezier(.3,.7,.4,1) forwards}
-mark.hl:nth-of-type(2){animation-delay:.35s}mark.hl:nth-of-type(3){animation-delay:.7s}
-@keyframes hl{to{background-size:100% 52%}}
-/* portrait decorations */
-.blob{position:absolute;inset:-26px -30px -22px -18px;background:linear-gradient(135deg,rgba(179,175,143,.75),rgba(194,85,58,.35) 70%,rgba(65,90,119,.35));border-radius:42% 58% 63% 37%/45% 40% 60% 55%;animation:morph 16s ease-in-out infinite;z-index:0}
-@keyframes morph{50%{border-radius:58% 42% 38% 62%/55% 62% 38% 45%;transform:rotate(8deg)}}
-.ring{position:absolute;inset:0;border:2px solid var(--navy);border-radius:50%;transform:translate(18px,16px);z-index:1;opacity:.75}
-.sticker{position:absolute;z-index:3;white-space:nowrap;background:#fff;border:1px solid var(--line);border-radius:10px;padding:7px 12px;font-size:.86rem;font-weight:500;color:var(--navy);box-shadow:0 8px 20px rgba(13,27,42,.10);animation:bob 6s ease-in-out infinite}
-.sticker.s1{top:4%;left:-30%;rotate:-6deg}
-.sticker.s2{top:48%;right:-24%;rotate:5deg;animation-delay:-2s}
-.sticker.s3{bottom:-2%;left:-8%;rotate:-3deg;animation-delay:-4s}
-@keyframes bob{50%{transform:translateY(-6px)}}
-/* hero data decoration */
-.deco{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
-.deco .trend{stroke-dasharray:2400;stroke-dashoffset:2400;animation:draw 3.2s .3s ease-out forwards}
-.deco .trend2{stroke-dasharray:2400;stroke-dashoffset:2400;animation:draw 3.6s .9s ease-out forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-.deco .pts circle{animation:float 9s ease-in-out infinite}
-.deco .pts circle:nth-child(3n){animation-duration:12s;animation-delay:-3s}
-.deco .pts circle:nth-child(3n+1){animation-duration:10s;animation-delay:-6s}
-@keyframes float{50%{transform:translateY(-10px)}}
-/* icon buttons */
-.icons{display:flex;gap:10px;align-items:center}
-.ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);background:#fff;color:var(--navy);transition:transform .15s,border-color .15s,color .15s}
-.ic:hover{transform:translateY(-2px);border-color:var(--pop);color:var(--pop)}
-.ic svg{width:19px;height:19px}
-.cta{align-items:center}
-/* highlights bar */
-.hi-bar{position:relative;z-index:3;list-style:none;margin:-44px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 30px rgba(13,27,42,.08);overflow:hidden}
-.hi-bar li{padding:18px 22px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
-.hi-bar li:last-child{border-right:0}
-.hi-bar b{font:700 1.08rem var(--display);color:var(--heading);display:flex;align-items:center;gap:8px}
-.hi-bar b::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--pop);rotate:45deg}
-.hi-bar span{font-size:.88rem;color:var(--muted)}
-/* impact numbers */
-.impact{padding:64px 0 8px}
-.impact-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px}
-.impact-head h2{font:700 1.6rem var(--display);margin:0;color:var(--heading)}
-.impact-head p{margin:4px 0 0;color:var(--muted);font-size:.92rem}
-.tabs{display:flex;gap:6px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px}
-.tabs button{white-space:nowrap;font:500 .88rem var(--sans);border:0;background:none;color:var(--muted);padding:7px 14px;border-radius:999px;cursor:pointer}
-.tabs button[aria-selected="true"]{background:var(--navy);color:#fff}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 20px 18px;position:relative;overflow:hidden}
-.stat::after{content:"";position:absolute;left:20px;right:20px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:linear-gradient(90deg,var(--pop),var(--khaki));transform:scaleX(var(--w,0));transform-origin:left;transition:transform 1s cubic-bezier(.3,.7,.4,1)}
-.stat .v{font:800 2.4rem var(--display);color:var(--heading);letter-spacing:-.02em;line-height:1.1;font-variant-numeric:tabular-nums}
-.stat .l{font-size:.9rem;color:var(--muted);margin-top:4px}
-/* sections */
-section.block{padding:72px 0}
-.sh{display:flex;align-items:baseline;gap:14px;margin-bottom:34px}
-.sh .n{font:500 .85rem var(--mono);color:var(--muted)}
-.sh h2{font-family:var(--display);font-weight:700;font-size:2rem;margin:0;color:var(--heading)}
-.sh::after{content:"";flex:1;height:1px;background:var(--line);align-self:center;margin-left:8px}
-.sub{font:500 .78rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 18px}
-.sub b{color:var(--heading);font-weight:500;margin-left:6px}
+/* experience timeline */
+.xp-group+.xp-group{margin-top:72px}
+.xp-group>h3{font-size:1.05rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--pink);margin-bottom:8px}
+.xp{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:8px 56px;padding:36px 0;border-bottom:1px solid var(--line)}
+.xp:last-child{border-bottom:0}
+.xp .org{font-size:1.2rem;font-weight:700;line-height:1.35;color:var(--ink)}
+.xp .when{margin-top:6px;font-size:.95rem;font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
+.xp h4{font-size:1.25rem;font-weight:700;line-height:1.35;color:var(--violet)}
+.xp ul{margin:12px 0 0;padding-left:20px}
+.xp li{margin-bottom:6px}
+.xp li::marker{color:var(--pink)}
+.xp p{margin:10px 0 0}
+.where{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:700;color:var(--pink)}
+.where svg{width:16px;height:16px;flex:none}
 
-/* work */
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
-.card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(30,35,45,.10)}
-.thumb{aspect-ratio:16/9;display:grid;place-items:center;border-bottom:1px solid var(--line);overflow:hidden}
+/* projects */
+#work{position:relative}
+#work::before{content:"";position:absolute;left:50%;top:300px;bottom:180px;width:min(58%,640px);transform:translateX(-50%);background:var(--block);border-radius:28px;z-index:0}
+#work .wrap{position:relative;z-index:1}
+.count{display:inline-block;margin-top:12px;font-size:.9rem;font-weight:600;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.card{background:var(--panel);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.thumb{aspect-ratio:16/9;display:grid;place-items:center;overflow:hidden}
+.thumb svg,.thumb img{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.card:hover .thumb svg,.card:hover .thumb img{transform:scale(1.03)}
 .thumb svg{width:100%;height:100%;display:block}
-.cb{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
-.yr{font:500 .78rem var(--mono);color:var(--muted)}
-.card h3{font-family:var(--display);font-weight:600;font-size:1.3rem;margin:0;color:var(--heading)}
-.card h3 a{text-decoration:none}
-.card h3 a:hover{color:var(--accent)}
-.card p{margin:0;color:var(--body);font-size:.95rem}
-.links{display:flex;gap:14px;font-size:.88rem;margin-top:2px}
-.links a{color:var(--accent);text-decoration:none;font-weight:500}
-.links a:hover{text-decoration:underline}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
-.tags span{font:500 .74rem var(--mono);background:var(--aqua-soft);color:var(--slate);border-radius:6px;padding:3px 8px}
-
-
+.cb{padding:24px 26px 26px;display:flex;flex-direction:column;gap:8px;flex:1}
+.yr{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--pink);font-variant-numeric:tabular-nums}
+.card h3{font-size:1.3rem;font-weight:700;letter-spacing:-.01em;line-height:1.3}
+.card h3 a{text-decoration:none;transition:color .15s}
+.card h3 a:hover{color:var(--violet)}
+.card p{margin:0;font-size:.95rem;color:var(--body)}
+.links{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:.92rem}
+.links a{display:inline-flex;align-items:center;min-height:34px;color:var(--violet);font-weight:600;text-decoration:none;background:linear-gradient(currentColor,currentColor) no-repeat 0 82%/0 2px;transition:background-size .25s ease}
+.links a:hover{background-size:100% 2px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:12px}
+.tags span{font-size:.76rem;font-weight:500;background:var(--violet-soft);color:var(--violet-deep);border-radius:8px;padding:3px 10px}
+:root[data-theme="dark"] .tags span{color:var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tags span{color:var(--ink)}}
 .thumb.auto{position:relative;background:var(--c1)}
-.thumb.auto::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 30%,rgba(255,255,255,.7) 0 18%,transparent 19%),radial-gradient(circle at 80% 70%,var(--c2) 0 22%,transparent 23%),radial-gradient(circle at 65% 20%,rgba(255,255,255,.45) 0 9%,transparent 10%)}
-.thumb.auto span{position:relative;font:800 2.4rem var(--display);color:var(--heading);opacity:.85;letter-spacing:-.01em;padding:0 20px;text-align:center;line-height:1.1;word-break:break-word}
-.card.new .yr::after{content:"NEW";margin-left:8px;font-size:.68rem;background:var(--khaki-soft);color:var(--navy);border-radius:4px;padding:1px 6px}
+.thumb.auto span{position:relative;font-size:1.9rem;font-weight:800;color:#2B241D;letter-spacing:-.02em;padding:0 20px;text-align:center;line-height:1.15;word-break:break-word}
+.card.new .yr::after{content:"New";margin-left:8px;letter-spacing:.04em;font-size:.7rem;background:var(--pink-soft);color:var(--pink-deep);border-radius:6px;padding:1px 7px}
 
-/* about */
-.about{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;align-items:start}
-.about p{margin:0 0 14px;font-size:1.03rem;color:var(--body)}
-.facts{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
-.facts h4{font:500 .78rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
-.facts .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
-.facts .chips:last-child{margin-bottom:0}
-.facts .chips span{font-size:.86rem;background:var(--stone);border:1px solid var(--line);border-radius:999px;padding:3px 11px}
-
-/* experience */
-.tl{position:relative;padding-left:26px}
-.tl::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--line)}
-.item{position:relative;padding-bottom:34px}
-.item:last-child{padding-bottom:0}
-.item::before{content:"";position:absolute;left:-26px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--panel);border:2px solid var(--khaki)}
-.when{font:500 .8rem var(--mono);color:var(--muted)}
-.item h3{font-family:var(--display);font-weight:600;font-size:1.15rem;margin:4px 0 8px;color:var(--heading)}
-.item h3 span{color:var(--accent);font-weight:500}
-.item ul{margin:0;padding-left:18px;color:var(--body)}
-.item li{margin-bottom:4px}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.skill{background:var(--panel);border-radius:20px;padding:26px;box-shadow:var(--shadow)}
+.skill h3{font-size:1.02rem;font-weight:700;color:var(--violet);margin-bottom:12px}
+.skill ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.skill li{font-size:.86rem;font-weight:500;color:var(--ink);background:var(--soft);border-radius:8px;padding:4px 11px}
 
 /* contact */
-.contact{position:relative;overflow:hidden;background:radial-gradient(circle at 0% 0%,rgba(179,175,143,.35),transparent 45%),radial-gradient(circle at 100% 100%,rgba(65,90,119,.25),transparent 50%),linear-gradient(135deg,#f3f2ea,#eef2f6);border:1px solid var(--line);border-radius:20px;padding:44px;text-align:center}
-.contact h3{font-family:var(--display);font-weight:700;font-size:1.8rem;margin:0 0 10px;color:var(--heading)}
-.contact p{margin:0 auto 24px;max-width:480px;color:var(--body)}
-.contact .btn.primary{color:#fff}
-.contact .cta{justify-content:center}
-footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.contact h2{font-size:clamp(2.4rem,5.4vw,3.6rem);font-weight:800;letter-spacing:-.03em;line-height:1.05;color:var(--violet)}
+.contact .copy p{margin:16px 0 0;font-size:1.06rem;max-width:440px}
+.reach{background:var(--violet);border-radius:24px;padding:36px;display:grid;gap:14px;box-shadow:0 24px 50px color-mix(in srgb,var(--violet) 28%,transparent)}
+.reach a{display:flex;align-items:center;gap:16px;min-height:64px;padding:12px 18px;border-radius:16px;background:rgba(255,255,255,.12);color:#fff;text-decoration:none;transition:background-color .15s,transform .15s}
+.reach a:hover{background:rgba(255,255,255,.22);transform:translateX(4px)}
+.reach svg{width:22px;height:22px;flex:none}
+.reach span{display:flex;flex-direction:column;line-height:1.35;min-width:0}
+.reach small{font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.reach b{font-weight:600;overflow-wrap:anywhere}
+footer{padding:28px 0 44px;font-size:.88rem;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding-top:24px}
 
-/* placeholder marker — remove once real content is filled in */
-.todo{background:#fff6c9;border-bottom:1px dashed #d8b84a;border-radius:3px;padding:0 3px}
+@media (prefers-reduced-motion:no-preference){
+  .enter{animation:enter .7s cubic-bezier(.2,.7,.2,1) both}
+  .enter.d2{animation-delay:.12s}
+  @keyframes enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
-.reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.cloud,.blob,.sticker,.deco *{animation:none!important}.deco .trend,.deco .trend2{stroke-dashoffset:0}mark.hl{animation:none;background-size:100% 52%}html{scroll-behavior:auto}}
-
+@media (max-width:980px){
+  .about{grid-template-columns:1fr;gap:48px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .skills{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .contact{grid-template-columns:1fr}
+  .xp{grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:8px 32px}
+}
 @media (max-width:760px){
   .nav ul li.hide-sm{display:none}
-  .nav ul{gap:16px}
-  .grid,.about{grid-template-columns:1fr}
-  .avatar{width:150px;height:150px}
-  .contact{padding:32px 20px}
-  .wrap{padding:0 16px}
+  .hero{padding:24px 0 64px}
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  .photo{order:-1;aspect-ratio:4/3;border-radius:22px}
+  .photo img{object-position:50% 22%}
+  section.block{padding:64px 0}
+  .head{margin-bottom:36px}
+  .info{padding:30px 26px}
+  .xp{grid-template-columns:1fr;padding:28px 0}
+  .xp h4{margin-top:10px}
+  .grid,.skills{grid-template-columns:1fr;gap:20px}
+  #work::before{width:72%;top:220px}
+  .btn{width:100%}
+  .cta .btn.line{width:auto;flex:1}
+  .reach{padding:20px}
+  .wrap{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
 }
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<nav class="nav">
+<nav class="nav" aria-label="Primary">
   <div class="wrap">
-    <a class="brand" href="#top">Eloise He</a>
+    <a class="brand" href="#top">Eloise He<b>.</b></a>
     <ul>
-      <li><a href="#work">Work</a></li>
       <li class="hide-sm"><a href="#about">About</a></li>
       <li class="hide-sm"><a href="#experience">Experience</a></li>
-      <li class="hide-sm"><a href="Eloise_He_Resume.pdf?v=2026-11-24" target="_blank" rel="noopener">Résumé</a></li>
+      <li><a href="#work">Projects</a></li>
+      <li class="hide-sm"><a href="#skills">Skills</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
 </nav>
 
 <header class="hero" id="top">
-  <svg class="deco" viewBox="0 0 1400 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <g class="pts"><circle cx="453" cy="135" r="2.5" fill="#415A77" opacity="0.1"/><circle cx="512" cy="89" r="5" fill="#415A77" opacity="0.14"/><circle cx="120" cy="269" r="3" fill="#C2553A" opacity="0.1"/><circle cx="83" cy="343" r="3" fill="#C2553A" opacity="0.1"/><circle cx="69" cy="171" r="5" fill="#B3AF8F" opacity="0.14"/><circle cx="587" cy="330" r="5" fill="#415A77" opacity="0.18"/><circle cx="144" cy="346" r="3" fill="#415A77" opacity="0.18"/><circle cx="767" cy="91" r="2.5" fill="#C2553A" opacity="0.14"/><circle cx="953" cy="274" r="3.5" fill="#C2553A" opacity="0.22"/><circle cx="506" cy="184" r="3" fill="#415A77" opacity="0.14"/><circle cx="804" cy="323" r="3.5" fill="#B3AF8F" opacity="0.22"/><circle cx="853" cy="97" r="5" fill="#415A77" opacity="0.22"/><circle cx="1060" cy="136" r="4" fill="#415A77" opacity="0.22"/><circle cx="1347" cy="99" r="5" fill="#B3AF8F" opacity="0.18"/><circle cx="973" cy="357" r="5" fill="#415A77" opacity="0.22"/><circle cx="1176" cy="532" r="4" fill="#415A77" opacity="0.1"/><circle cx="1024" cy="215" r="5" fill="#B3AF8F" opacity="0.22"/><circle cx="1003" cy="504" r="3.5" fill="#C2553A" opacity="0.1"/><circle cx="498" cy="365" r="4" fill="#415A77" opacity="0.1"/><circle cx="1076" cy="125" r="3" fill="#C2553A" opacity="0.22"/><circle cx="1284" cy="308" r="3" fill="#C2553A" opacity="0.22"/><circle cx="769" cy="502" r="4" fill="#C2553A" opacity="0.18"/><circle cx="1381" cy="401" r="4" fill="#415A77" opacity="0.14"/><circle cx="116" cy="136" r="3" fill="#C2553A" opacity="0.1"/><circle cx="1164" cy="151" r="3.5" fill="#415A77" opacity="0.1"/><circle cx="587" cy="245" r="5" fill="#415A77" opacity="0.18"/><circle cx="967" cy="318" r="5" fill="#C2553A" opacity="0.1"/><circle cx="1259" cy="450" r="5" fill="#C2553A" opacity="0.22"/><circle cx="559" cy="112" r="4" fill="#415A77" opacity="0.1"/><circle cx="94" cy="164" r="3" fill="#B3AF8F" opacity="0.1"/><circle cx="841" cy="111" r="5" fill="#415A77" opacity="0.14"/><circle cx="1329" cy="367" r="2.5" fill="#C2553A" opacity="0.14"/><circle cx="208" cy="186" r="3.5" fill="#C2553A" opacity="0.18"/><circle cx="172" cy="484" r="4" fill="#C2553A" opacity="0.22"/><circle cx="437" cy="132" r="3.5" fill="#C2553A" opacity="0.18"/><circle cx="1160" cy="141" r="2.5" fill="#B3AF8F" opacity="0.14"/><circle cx="205" cy="332" r="2.5" fill="#415A77" opacity="0.18"/><circle cx="975" cy="191" r="3.5" fill="#B3AF8F" opacity="0.14"/><circle cx="1081" cy="326" r="5" fill="#415A77" opacity="0.18"/><circle cx="859" cy="454" r="3" fill="#C2553A" opacity="0.14"/><circle cx="1036" cy="173" r="5" fill="#B3AF8F" opacity="0.22"/><circle cx="1023" cy="555" r="3.5" fill="#B3AF8F" opacity="0.22"/><circle cx="271" cy="363" r="3.5" fill="#B3AF8F" opacity="0.22"/><circle cx="1337" cy="242" r="3" fill="#415A77" opacity="0.1"/><circle cx="658" cy="229" r="4" fill="#C2553A" opacity="0.1"/><circle cx="1273" cy="232" r="2.5" fill="#C2553A" opacity="0.1"/></g>
-    <path class="trend" d="M700 640 C 780 610, 840 630, 920 570 S 1060 520, 1140 500 S 1280 420, 1420 380" fill="none" stroke="#415A77" stroke-width="2" opacity=".22"/>
-    <path class="trend2" d="M760 660 C 860 640, 940 655, 1020 615 S 1180 590, 1260 560 S 1360 540, 1420 520" fill="none" stroke="#C2553A" stroke-width="1.6" stroke-dasharray="6 7" opacity=".28"/>
-  </svg>
   <div class="wrap hero-grid">
-    <div class="portrait">
-      <div class="blob"></div>
-      <div class="ring"></div>
-      <div class="avatar"><div><img src="photo.jpg" alt="Eloise He" width="320" height="320"></div></div>
-      <span class="sticker s1">📊 Data @ Solid Ground</span>
-      <span class="sticker s2">🔬 LAMDA, NJU</span>
-      <span class="sticker s3">✏️ Fashion designer</span>
-    </div>
-    <div class="hero-text">
-    <span class="pill"><span>Statistics &amp; Informatics @ UW · Class of 2029</span></span>
-    <h1>Eloise He</h1>
-    <p class="role">Statistics Student &amp; Data Analyst</p>
-    <p class="lede">I use data to answer real questions — from <mark class="hl">housing service gaps</mark> at a Seattle nonprofit to benchmarking <mark class="hl">machine-learning model reuse</mark> in research. Outside of that I build small, polished web apps people can actually use. Mainly working in <mark class="hl">Python, R, SQL</mark> and Tableau.</p>
-    <div class="cta">
-      <a class="btn primary" href="Eloise_He_Resume.pdf?v=2026-11-24" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span>Download Résumé</span></a>
-      <div class="icons">
-        <a class="ic" href="mailto:eloisehe8@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
-        <a class="ic" href="https://github.com/xitong-eloise-he" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
-        <a class="ic" href="https://www.linkedin.com/in/xitong-he-2061763b2/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
+    <div class="enter">
+      <h1>Hello,<span>I'm Eloise He</span></h1>
+      <p class="role">Data Analyst &amp; Statistics Student at the University of Washington</p>
+      <p class="lede">I use data to answer real questions, from housing service gaps at a Seattle nonprofit to benchmarking machine-learning model reuse in research. I work mainly in Python, R, SQL and Tableau.</p>
+      <div class="cta">
+        <a class="btn pink" href="Eloise_He_Resume.pdf?v=2026-11-24" target="_blank" rel="noopener">Download CV<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></a>
+        <a class="btn line" href="#work">View Projects</a>
       </div>
     </div>
-    </div>
+    <figure class="photo enter d2"><img src="photo.jpg" alt="Portrait of Eloise He" width="480" height="480" fetchpriority="high"></figure>
   </div>
 </header>
 
-<div class="wrap">
-  <ul class="hi-bar">
-    <li><b>AIME</b><span>Qualifier · 2024</span></li>
-    <li><b>Hi-MCM</b><span>First Prize · 500+ teams</span></li>
-    <li><b>LAMDA, NJU</b><span>ML research assistant</span></li>
-    <li><b>Solid Ground</b><span>Data analyst</span></li>
-  </ul>
-</div>
+<main id="main">
 
-<main>
-<section class="impact" id="impact">
-  <div class="wrap">
-    <div class="impact-head reveal">
-      <div><h2>Impact, in numbers</h2><p>Pick a role to see what it added up to.</p></div>
-      <div class="tabs" role="tablist" id="impTabs"></div>
+<section class="block" id="about" aria-labelledby="h-about" style="padding-top:24px">
+  <div class="wrap about">
+    <aside class="info" aria-label="Profile">
+      <dl>
+        <div><dt>Name</dt><dd>Eloise (Xitong) He</dd></div>
+        <div><dt>Role</dt><dd>Data Analyst, Solid Ground</dd></div>
+        <div><dt>Education</dt><dd>University of Washington<br>Statistics &amp; Informatics · 2029</dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:eloisehe8@gmail.com">eloisehe8@gmail.com</a></dd></div>
+        <div><dt>Location</dt><dd>Seattle, WA</dd></div>
+        <div><dt>Languages</dt><dd>Mandarin (native), English (fluent)</dd></div>
+        <div><dt>Interests</dt><dd>Teaching, fashion design, web apps</dd></div>
+        <div><dt>Social</dt><dd class="social">
+          <a href="https://www.linkedin.com/in/xitong-he-2061763b2/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
+          <a href="https://github.com/xitong-eloise-he" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+          <a href="mailto:eloisehe8@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        </dd></div>
+      </dl>
+    </aside>
+
+    <div class="copy">
+      <div class="stats">
+        <div class="stat"><div class="k">Records</div><div class="v">1,000+</div><div class="l">housing referrals analyzed at Solid Ground</div></div>
+        <div class="stat"><div class="k">Time Saved</div><div class="v">30%</div><div class="l">less monthly reporting after automation</div></div>
+        <div class="stat"><div class="k">Experiments</div><div class="v">120</div><div class="l">run for the LAMDA learnware benchmark</div></div>
+        <div class="stat"><div class="k">Projects</div><div class="v" id="projStat">7</div><div class="l">data, research and web apps below</div></div>
+      </div>
+      <h3 id="h-about">I turn messy records into clear decisions.</h3>
+      <p>I'm a student at the University of Washington with an intended major in Statistics &amp; Informatics, expected to graduate in 2029 (GPA 3.66).</p>
+      <p>At Solid Ground, a Seattle nonprofit, I turn housing service records into insights and dashboards that help place people in homes. This past summer I was a research assistant in Prof. Zhi-Hua Zhou's LAMDA group at Nanjing University, building a benchmark for reusing machine-learning models.</p>
+      <p>I've also spent years teaching calculus, statistics and TOEFL. Outside of data, I design clothing inspired by ethnic minority cultures; one series was published in a French fashion magazine.</p>
+      <a class="btn pink" href="Eloise_He_Resume.pdf?v=2026-11-24" target="_blank" rel="noopener">Download CV<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></a>
     </div>
-    <div class="stats" id="impStats" aria-live="polite"></div>
   </div>
 </section>
-<section class="block" id="work">
-  <div class="wrap">
-    <div class="sh reveal"><span class="n">01</span><h2>Work</h2></div>
-    <p class="sub reveal"><span>Projects</span><b id="projCount">7</b></p>
-    <div class="grid" id="grid">
 
-      <article class="card reveal">
+<section class="block" id="experience" aria-labelledby="h-exp">
+  <div class="wrap">
+    <div class="head"><h2 id="h-exp">Experience</h2><p>Data and research roles, teaching, and the education and awards behind them.</p></div>
+
+    <div class="xp-group">
+      <h3>Research &amp; Data</h3>
+      <div class="xp">
+        <div><div class="org">Solid Ground</div><div class="when">Jan 2026 – Present</div></div>
+        <div>
+          <h4>Data Analyst</h4>
+          <ul>
+            <li>Cut monthly reporting time 30% for a 6-person housing team by automating data cleaning in Python/SQL and training staff.</li>
+            <li>Analyzed 1,000+ referral records to surface long waits for families and seniors and dropped referrals; recommendations drove case-manager reallocation and a new follow-up step, supporting placement for 200+ people.</li>
+            <li>Interviewed 8 staff to define requirements, then built Tableau dashboards (placement rates, wait times) that replaced manual reports for 3 program teams, flagging priority cases and reporting to leadership and funders.</li>
+          </ul>
+          <div class="where"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>Seattle, WA</div>
+        </div>
+      </div>
+      <div class="xp">
+        <div><div class="org">LAMDA Group, Nanjing University</div><div class="when">Jun 2026 – Sep 2026</div></div>
+        <div>
+          <h4>Research Assistant</h4>
+          <ul>
+            <li>Delivered a learnware benchmark of 10 datasets and 30 models in 12 weeks, setting milestones with 2 mentors.</li>
+            <li>Ran 120 experiments comparing 4 identification baselines; the accuracy–runtime findings set the benchmark's default method.</li>
+          </ul>
+          <div class="where"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>Nanjing, China</div>
+        </div>
+      </div>
+      <div class="xp">
+        <div><div class="org">Ethnic Culture Research Society</div><div class="when">Jun 2022 – Apr 2025</div></div>
+        <div>
+          <h4>Research Assistant &amp; Vice President</h4>
+          <ul>
+            <li>Collected and analyzed cultural survey data on Xinjiang ethnic groups in Excel.</li>
+            <li>As Vice President, used the survey data to plan cross-cultural events, raising student participation 30%.</li>
+          </ul>
+          <div class="where"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>Nanjing, China</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="xp-group">
+      <h3>Teaching</h3>
+      <div class="xp">
+        <div><div class="org">Self-Employed</div><div class="when">Jun 2024 – Aug 2026</div></div>
+        <div>
+          <h4>TOEFL Tutor</h4>
+          <ul>
+            <li>Helped 20 students raise their TOEFL scores by an average of 15 points with personalized study plans and weekly progress tracking.</li>
+            <li>Ran a one-person tutoring program (scheduling, lesson design and client communication) and grew to 8 concurrent students through referrals.</li>
+          </ul>
+          <div class="where"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>Nanjing, China</div>
+        </div>
+      </div>
+      <div class="xp">
+        <div><div class="org">Academic Support Program</div><div class="when">Sep 2023 – Jun 2025</div></div>
+        <div>
+          <h4>Peer Tutor, Calculus &amp; Statistics</h4>
+          <ul><li>Selected by faculty; helped 30+ peers prepare for exams in one-on-one and small-group sessions, with 80% raising their grades.</li></ul>
+          <div class="where"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>Nanjing, China</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="xp-group">
+      <h3>Education &amp; Awards</h3>
+      <div class="xp">
+        <div><div class="org">University of Washington</div><div class="when">Expected Jun 2029</div></div>
+        <div>
+          <h4>Statistics &amp; Informatics (intended)</h4>
+          <p>GPA 3.66. Coursework: Foundations of Informatics, Intro to Data Science, Statistical Reasoning, Data Programming, Matrix Algebra.</p>
+          <div class="where"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>Seattle, WA</div>
+        </div>
+      </div>
+      <div class="xp">
+        <div><div class="org">Global Hi-MCM</div><div class="when">2025</div></div>
+        <div><h4>First Prize, International Mathematical Modeling Competition</h4><p>Among 500+ international teams, applying statistical modeling to real-world problems.</p></div>
+      </div>
+      <div class="xp">
+        <div><div class="org">CTB Mathematical Modeling Competition</div><div class="when">2025</div></div>
+        <div><h4>National Finalist</h4><p>Completed optimization and modeling tasks using Python and R.</p></div>
+      </div>
+      <div class="xp">
+        <div><div class="org">American Invitational Mathematics Examination (MAA)</div><div class="when">2024</div></div>
+        <div><h4>AIME Qualifier</h4><p>Qualified for the invitation-only AIME through top performance on the AMC 10/12.</p></div>
+      </div>
+      <div class="xp">
+        <div><div class="org">Independent Designer</div><div class="when">2024 – 2025</div></div>
+        <div><h4>Clothing Series, Published in <i>L'attirance</i></h4><p>Designed an original clothing series inspired by ethnic minority cultures using Adobe Illustrator and Procreate; published in the French fashion magazine <i>L'attirance</i>.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="work" aria-labelledby="h-work">
+  <div class="wrap">
+    <div class="head"><h2 id="h-work">Projects</h2><p>Data analysis, research and web apps I've built.</p><span class="count"><span id="projCount">7</span> projects</span></div>
+    <div class="grid" id="grid">
+      <article class="card">
         <div class="thumb" style="background:#f0f3f6">
           <svg viewBox="0 0 320 180" aria-hidden="true">
             <g fill="#7f95ae"><rect x="60" y="30" width="200" height="18" rx="4"/></g>
@@ -314,8 +396,8 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
         </div>
       </article>
 
-      <article class="card reveal">
-        <div class="thumb" style="background:#2b2a33"><img src="img/duolingo-churn.jpg" alt="Duolingo owl crying on the sidewalk as users walk away" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:40% 55%;display:block"></div>
+      <article class="card">
+        <div class="thumb" style="background:#2b2a33"><img src="img/duolingo-churn.jpg" width="1000" height="666" alt="Duolingo owl crying on the sidewalk as users walk away" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:40% 55%;display:block"></div>
         <div class="cb">
           <span class="yr">2026 · <span>Product</span></span>
           <h3><a href="/app-review-insights/report/" target="_blank" rel="noopener">Why Duolingo Users Leave ↗</a></h3>
@@ -325,7 +407,7 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
         </div>
       </article>
 
-      <article class="card reveal">
+      <article class="card">
         <div class="thumb" style="background:#0D1B2A">
           <svg viewBox="0 0 320 180" aria-hidden="true">
             <defs><linearGradient id="lzSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D1B2A"/><stop offset="1" stop-color="#415A77"/></linearGradient></defs>
@@ -348,7 +430,7 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
         </div>
       </article>
 
-      <article class="card reveal">
+      <article class="card">
         <div class="thumb" style="background:#f5f4ee">
           <svg viewBox="0 0 320 180" aria-hidden="true">
             <rect x="85" y="15" width="150" height="150" rx="6" fill="#f4f3ec"/>
@@ -370,7 +452,7 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
         </div>
       </article>
 
-      <article class="card reveal">
+      <article class="card">
         <div class="thumb" style="background:#f0f3f6">
           <svg viewBox="0 0 320 180" aria-hidden="true">
             <rect x="92" y="18" width="144" height="144" rx="6" fill="#fff" stroke="#1B263B" stroke-width="2"/>
@@ -401,8 +483,8 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
         </div>
       </article>
 
-      <article class="card reveal">
-        <div class="thumb" style="background:#0f172a"><img src="img/treehole-cover.jpg" alt="Treehole: an anonymous, bilingual space to share what weighs on you" loading="lazy" style="width:100%;height:100%;object-fit:contain;display:block"></div>
+      <article class="card">
+        <div class="thumb" style="background:#0f172a"><img src="img/treehole-cover.jpg" width="1280" height="640" alt="Treehole: an anonymous, bilingual space to share what weighs on you" loading="lazy" style="width:100%;height:100%;object-fit:contain;display:block"></div>
         <div class="cb">
           <span class="yr">2026</span>
           <h3><a href="/treehole/" target="_blank" rel="noopener">Treehole ↗</a></h3>
@@ -412,8 +494,8 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
         </div>
       </article>
 
-      <article class="card reveal">
-        <div class="thumb" style="background:#fff"><img src="img/lamda-logo.png" alt="LAMDA: Learning And Mining from DatA, Nanjing University" loading="lazy" style="width:78%;height:78%;object-fit:contain;display:block"></div>
+      <article class="card">
+        <div class="thumb" style="background:#fff"><img src="img/lamda-logo.png" width="900" height="385" alt="LAMDA: Learning And Mining from DatA, Nanjing University" loading="lazy" style="width:78%;height:78%;object-fit:contain;display:block"></div>
         <div class="cb">
           <span class="yr">2026 · <span>Research</span></span>
           <h3>Learnware Benchmark</h3>
@@ -422,151 +504,55 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.85rem
         </div>
       </article>
 
+
     </div>
   </div>
 </section>
 
-<section class="block" id="about" style="background:linear-gradient(135deg,#f2f0e6 0%,#f5f5f1 45%,#e8edf3 100%);border-block:1px solid var(--line)">
+<section class="block" id="skills" aria-labelledby="h-skills">
   <div class="wrap">
-    <div class="sh reveal"><span class="n">02</span><h2>About</h2></div>
-    <div class="about">
-      <div class="reveal">
-        <p>Hi! I'm Eloise (Xitong He), a student at the University of Washington with an intended major in Statistics &amp; Informatics, expected to graduate in 2029 (GPA 3.66).</p>
-        <p>I'm a data analyst at Solid Ground, a Seattle nonprofit, where I turn housing service records into insights and dashboards that help place people in homes. This past summer I worked as a research assistant in Prof. Zhi-Hua Zhou's LAMDA group at Nanjing University, building a benchmark for reusing machine-learning models.</p>
-        <p>I've also spent years teaching — calculus, statistics and TOEFL — and I enjoy explaining ideas clearly. Outside of data, I design clothing inspired by ethnic minority cultures, and one of my series was published in a French fashion magazine.</p>
-      </div>
-      <aside class="facts reveal">
-        <h4>Languages &amp; Databases</h4>
-        <div class="chips"><span>Python</span><span>SQL</span><span>R</span><span>JavaScript</span><span>PostgreSQL</span><span>DuckDB</span><span>BigQuery</span><span>Supabase</span></div>
-        <h4>Data &amp; Analytics</h4>
-        <div class="chips"><span>Funnels &amp; cohorts</span><span>Attribution</span><span>RFM</span><span>A/B testing</span><span>Regression</span><span>pandas</span><span>Tableau</span><span>Power BI</span><span>Excel</span></div>
-        <h4>AI / LLM</h4>
-        <div class="chips"><span>Claude API</span><span>Structured outputs</span><span>LLM text classification</span><span>scikit-learn</span><span>XGBoost</span></div>
-        <h4>Frameworks &amp; Tools</h4>
-        <div class="chips"><span>FastAPI</span><span>Node.js</span><span>React</span><span>Git/GitHub</span><span>GitHub Actions</span><span>Docker</span><span>AWS</span></div>
-        <h4>Product &amp; Program</h4>
-        <div class="chips"><span>PRDs</span><span>Competitive analysis</span><span>Experiment design</span><span>User interviews</span><span>Notion</span><span>Asana</span></div>
-        <h4>Design</h4>
-        <div class="chips"><span>Adobe Illustrator</span><span>Procreate</span></div>
-        <h4>Languages</h4>
-        <div class="chips"><span>Mandarin (native)</span><span>English (fluent)</span></div>
-      </aside>
+    <div class="head"><h2 id="h-skills">Skills</h2><p>The tools I use for analysis, research and building.</p></div>
+    <div class="skills">
+      <div class="skill"><h3>Languages &amp; Databases</h3><ul><li>Python</li><li>SQL</li><li>R</li><li>JavaScript</li><li>PostgreSQL</li><li>DuckDB</li><li>BigQuery</li><li>Supabase</li></ul></div>
+      <div class="skill"><h3>Data &amp; Analytics</h3><ul><li>Funnels &amp; cohorts</li><li>Attribution</li><li>RFM</li><li>A/B testing</li><li>Regression</li><li>pandas</li><li>Tableau</li><li>Power&nbsp;BI</li><li>Excel</li></ul></div>
+      <div class="skill"><h3>AI / LLM</h3><ul><li>Claude API</li><li>Structured outputs</li><li>LLM text classification</li><li>scikit-learn</li><li>XGBoost</li></ul></div>
+      <div class="skill"><h3>Frameworks &amp; Tools</h3><ul><li>FastAPI</li><li>Node.js</li><li>React</li><li>Git/GitHub</li><li>GitHub Actions</li><li>Docker</li><li>AWS</li></ul></div>
+      <div class="skill"><h3>Product &amp; Program</h3><ul><li>PRDs</li><li>Competitive analysis</li><li>Experiment design</li><li>User interviews</li><li>Notion</li><li>Asana</li></ul></div>
+      <div class="skill"><h3>Design</h3><ul><li>Adobe Illustrator</li><li>Procreate</li></ul></div>
     </div>
   </div>
 </section>
 
-<section class="block" id="experience">
-  <div class="wrap">
-    <div class="sh reveal"><span class="n">03</span><h2>Experience</h2></div>
-    <div>
-    <p class="sub">Research &amp; Data</p>
-    <div class="tl">
-      <div class="item">
-        <div class="when">Jan 2026 – Present · Seattle, WA</div>
-        <h3>Data Analyst · <span>Solid Ground</span></h3>
-        <ul>
-          <li>Cut monthly reporting time 30% for a 6-person housing team by automating data cleaning in Python/SQL and training staff.</li>
-          <li>Analyzed 1,000+ referral records to surface long waits for families and seniors and dropped referrals; recommendations drove case-manager reallocation and a new follow-up step, supporting placement for 200+ people.</li>
-          <li>Interviewed 8 staff to define requirements, then built Tableau dashboards (placement rates, wait times) that replaced manual reports for 3 program teams, flagging priority cases and reporting to leadership and funders.</li>
-        </ul>
-      </div>
-      <div class="item">
-        <div class="when">Jun 2026 – Sep 2026 · Nanjing, China</div>
-        <h3>Research Assistant · <span>LAMDA Group, Nanjing University</span></h3>
-        <ul>
-          <li>Delivered a learnware benchmark of 10 datasets and 30 models in 12 weeks, setting milestones with 2 mentors.</li>
-          <li>Ran 120 experiments comparing 4 identification baselines; the accuracy–runtime findings set the benchmark's default method.</li>
-        </ul>
-      </div>
-      <div class="item">
-        <div class="when">Jun 2022 – Apr 2025 · Nanjing, China</div>
-        <h3>Research Assistant &amp; Vice President · <span>Ethnic Culture Research Society</span></h3>
-        <ul>
-          <li>Collected and analyzed cultural survey data on Xinjiang ethnic groups in Excel.</li>
-          <li>As Vice President, used the survey data to plan cross-cultural events, raising student participation 30%.</li>
-        </ul>
-      </div>
+<section class="block" id="contact" aria-labelledby="h-contact">
+  <div class="wrap contact">
+    <div class="copy">
+      <h2 id="h-contact">Let's Work Together</h2>
+      <p>Open to internships, collaborations, or a chat about something you're building. Email is the fastest way to reach me.</p>
     </div>
-
-    <p class="sub" style="margin-top:44px">Teaching</p>
-    <div class="tl">
-      <div class="item">
-        <div class="when">Jun 2024 – Aug 2026 · Nanjing, China</div>
-        <h3>TOEFL Tutor · <span>Self-Employed</span></h3>
-        <ul>
-          <li>Helped 20 students raise their TOEFL scores by an average of 15 points with personalized study plans and weekly progress tracking.</li>
-          <li>Ran a one-person tutoring program — scheduling, lesson design and client communication — and grew to 8 concurrent students through referrals.</li>
-        </ul>
-      </div>
-      <div class="item">
-        <div class="when">Sep 2023 – Jun 2025 · Nanjing, China</div>
-        <h3>Peer Tutor, Calculus &amp; Statistics · <span>Academic Support Program</span></h3>
-        <ul><li>Selected by faculty; helped 30+ peers prepare for exams in one-on-one and small-group sessions, with 80% raising their grades.</li></ul>
-      </div>
-    </div>
-
-    <p class="sub" style="margin-top:44px">Education &amp; Awards</p>
-    <div class="tl">
-      <div class="item">
-        <div class="when">Expected Jun 2029 · Seattle, WA</div>
-        <h3>Statistics &amp; Informatics (intended) · <span>University of Washington</span></h3>
-        <ul><li>GPA 3.66. Coursework: Foundations of Informatics, Intro to Data Science, Statistical Reasoning, Data Programming, Matrix Algebra.</li></ul>
-      </div>
-      <div class="item">
-        <div class="when">2025</div>
-        <h3>First Prize · <span>Global Hi-MCM International Mathematical Modeling Competition</span></h3>
-        <ul><li>Among 500+ international teams, applying statistical modeling to real-world problems.</li></ul>
-      </div>
-      <div class="item">
-        <div class="when">2025</div>
-        <h3>National Finalist · <span>CTB Mathematical Modeling Competition</span></h3>
-        <ul><li>Completed optimization and modeling tasks using Python and R.</li></ul>
-      </div>
-      <div class="item">
-        <div class="when">2024</div>
-        <h3>AIME Qualifier · <span>American Invitational Mathematics Examination (MAA)</span></h3>
-        <ul><li>Qualified for the invitation-only AIME through top performance on the AMC 10/12.</li></ul>
-      </div>
-      <div class="item">
-        <div class="when">2024 – 2025</div>
-        <h3>Independent Designer</h3>
-        <ul><li>Designed an original clothing series inspired by ethnic minority cultures using Adobe Illustrator and Procreate; published in the French fashion magazine <i>L'attirance</i>.</li></ul>
-      </div>
-    </div>
-    </div>
-  </div>
-</section>
-
-<section class="block" id="contact" style="padding-top:24px">
-  <div class="wrap">
-    <div class="sh reveal"><span class="n">04</span><h2>Contact</h2></div>
-    <div class="contact reveal">
-      <h3>Let's talk</h3>
-      <p>Open to internships, collaborations, or just a chat about something you're building.</p>
-      <div class="cta">
-        <a class="btn primary" href="mailto:eloisehe8@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>eloisehe8@gmail.com</a>
-        <a class="btn" href="https://github.com/xitong-eloise-he" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/xitong-he-2061763b2/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>LinkedIn</a>
-      </div>
+    <div class="reach">
+      <a href="mailto:eloisehe8@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><small>Email</small><b>eloisehe8@gmail.com</b></span></a>
+      <a href="https://www.linkedin.com/in/xitong-he-2061763b2/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg><span><small>LinkedIn</small><b>Xitong (Eloise) He</b></span></a>
+      <a href="https://github.com/xitong-eloise-he" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg><span><small>GitHub</small><b>xitong-eloise-he</b></span></a>
+      <a href="Eloise_He_Resume.pdf?v=2026-11-24" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span><small>Résumé</small><b>Download PDF</b></span></a>
     </div>
   </div>
 </section>
 </main>
 
-<footer>© <span id="yr">2026</span> Eloise He</footer>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Eloise He</span><span>Seattle, WA</span></div></footer>
 
 <script>
 document.getElementById('yr').textContent = new Date().getFullYear();
 
-/* ---- GitHub sync: new public repos appear in Work automatically ---- */
+/* ---- GitHub sync: new public repos appear in Projects automatically ---- */
 (function () {
   const USER = 'xitong-eloise-he';
   // Repos already shown as hand-made cards above, plus this site's own repo.
   const SKIP = new Set(['gomoku', 'sudoku', 'treehole', 'ga4-funnel-analysis', 'app-review-insights', 'lasers-in-the-night-sky', USER + '.github.io']);
   const HIDE_TOPIC = 'hide-from-site';   // add this topic on GitHub to keep a repo off the site
-  const PALETTE = [['#e3e5e0','#c9c5aa'], ['#e3e8ee','#7f95ae'], ['#e6e3d3','#c9c5aa'], ['#e6e3d3','#B3AF8F'], ['#e0e1dd','#9fb0c4']];
+  const PALETTE = ['#EFE5D6', '#F5DFD5', '#E8E2D2', '#EDE3D3'];
   const CACHE = 'gh-repos-v1';
-  const grid = document.getElementById('grid'), count = document.getElementById('projCount');
+  const grid = document.getElementById('grid'), count = document.getElementById('projCount'), stat = document.getElementById('projStat');
   const base = grid.querySelectorAll('article.card').length;
   let repos = null;
 
@@ -575,13 +561,13 @@ document.getElementById('yr').textContent = new Date().getFullYear();
   const hash = t => [...t].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 
   function card(r) {
-    const [c1, c2] = PALETTE[hash(r.name) % PALETTE.length];
+    const c1 = PALETTE[hash(r.name) % PALETTE.length];
     const site = r.homepage && /^https?:\/\//.test(r.homepage) ? r.homepage : (r.has_pages ? `https://${USER}.github.io/${r.name}/` : '');
     const tags = [r.language, ...(r.topics || []).filter(t => t !== HIDE_TOPIC)].filter(Boolean).slice(0, 5);
     const fresh = Date.now() - new Date(r.created_at) < 30 * 864e5;
     const main = site || r.html_url;
-    return `<article class="card in${fresh ? ' new' : ''}" data-repo="${esc(r.name)}">
-      <div class="thumb auto" style="--c1:${c1};--c2:${c2}"><span>${esc(pretty(r.name))}</span></div>
+    return `<article class="card${fresh ? ' new' : ''}" data-repo="${esc(r.name)}">
+      <div class="thumb auto" style="--c1:${c1}"><span>${esc(pretty(r.name))}</span></div>
       <div class="cb">
         <span class="yr">${new Date(r.created_at).getFullYear()}</span>
         <h3><a href="${esc(main)}" target="_blank" rel="noopener">${esc(pretty(r.name))} ↗</a></h3>
@@ -591,77 +577,28 @@ document.getElementById('yr').textContent = new Date().getFullYear();
       </div></article>`;
   }
 
-  window.renderRepos = function () {
+  function render() {
     if (!repos) return;
     grid.querySelectorAll('[data-repo]').forEach(el => el.remove());
     const list = repos.filter(r => !r.fork && !r.archived && !SKIP.has(r.name) && !(r.topics || []).includes(HIDE_TOPIC))
                       .sort((a, b) => new Date(b.created_at) - new Date(a.created_at));
     grid.insertAdjacentHTML('beforeend', list.map(card).join(''));
-    count.textContent = base + list.length;
-  };
+    count.textContent = stat.textContent = base + list.length;
+  }
 
-  try { const c = JSON.parse(localStorage.getItem(CACHE) || 'null'); if (c) { repos = c.data; window.renderRepos(); } } catch (e) {}
+  try { const c = JSON.parse(localStorage.getItem(CACHE) || 'null'); if (c) { repos = c.data; render(); } } catch (e) {}
   fetch(`https://api.github.com/users/${USER}/repos?per_page=100&sort=created`, { headers: { Accept: 'application/vnd.github+json' } })
     .then(r => r.ok ? r.json() : Promise.reject(r.status))
-    .then(data => { repos = data; window.renderRepos(); try { localStorage.setItem(CACHE, JSON.stringify({ t: Date.now(), data })); } catch (e) {} })
+    .then(data => { repos = data; render(); try { localStorage.setItem(CACHE, JSON.stringify({ t: Date.now(), data })); } catch (e) {} })
     .catch(() => {});   // offline or rate-limited: keep the hand-made cards (and any cached repos)
 })();
 
-/* ---- Impact numbers ---- */
-(function () {
-  const DATA = [
-    { en: 'Solid Ground', s: [
-      { v: 1000, suf: '+', en: 'referral records analyzed' },
-      { v: 200, suf: '+', en: 'people supported in housing placement' },
-      { v: 30, suf: '%', en: 'less monthly reporting time' },
-      { v: 3, en: 'program teams on live dashboards' } ] },
-    { en: 'LAMDA research', s: [
-      { v: 10, en: 'datasets benchmarked' },
-      { v: 30, en: 'models trained' },
-      { v: 120, en: 'experiments run' },
-      { v: 4, en: 'baselines compared' } ] },
-    { en: 'Teaching', s: [
-      { v: 20, en: 'TOEFL students tutored' },
-      { v: 15, pre: '+', en: 'average TOEFL point gain' },
-      { v: 30, suf: '+', en: 'peers tutored in calc & stats' },
-      { v: 80, suf: '%', en: 'of those peers raised their grades' } ] }
-  ];
-  const tabs = document.getElementById('impTabs'), box = document.getElementById('impStats');
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let cur = 0, seen = false;
-  const fmt = n => n.toLocaleString('en-US');
-  function count(el, to, pre, suf) {
-    if (still || !seen) { el.textContent = pre + fmt(to) + suf; return; }
-    const t0 = performance.now(), d = 900;
-    (function step(t) { const k = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - k, 3);
-      el.textContent = pre + fmt(Math.round(to * e)) + suf; if (k < 1) requestAnimationFrame(step); })(t0);
-  }
-  function show(i) {
-    cur = i;
-    tabs.querySelectorAll('button').forEach((b, j) => b.setAttribute('aria-selected', j === i));
-    box.innerHTML = DATA[i].s.map(x => `<div class="stat"><div class="v">0</div><div class="l">${x.en}</div></div>`).join('');
-    box.querySelectorAll('.stat').forEach((el, j) => {
-      const x = DATA[i].s[j]; count(el.querySelector('.v'), x.v, x.pre || '', x.suf || '');
-      requestAnimationFrame(() => el.style.setProperty('--w', seen ? (0.35 + 0.65 * (j + 1) / 4) : 0));
-    });
-  }
-  window.renderStats = function () {
-    tabs.innerHTML = DATA.map((d, j) => `<button role="tab" aria-selected="${j === cur}">${d.en}</button>`).join('');
-    tabs.querySelectorAll('button').forEach((b, j) => b.onclick = () => show(j));
-    show(cur);
-  };
-  window.renderStats();
-  new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { seen = true; show(cur); o.disconnect(); } }, { threshold: .3 }).observe(box);
-})();
-
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
-document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-const links = [...document.querySelectorAll('.nav ul a')];
+/* ---- highlight the nav link for the section in view ---- */
+const navLinks = [...document.querySelectorAll('.nav ul a[href^="#"]')];
 const spy = new IntersectionObserver(es => es.forEach(e => {
-  if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+  if (e.isIntersecting) navLinks.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
 }), { rootMargin: '-45% 0px -50% 0px' });
-document.querySelectorAll('section[id], header#top').forEach(s => spy.observe(s));
+document.querySelectorAll('section[id]').forEach(s => spy.observe(s));
 </script>
 </body>
 </html>
