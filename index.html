@@ -14,32 +14,32 @@
 <meta name="twitter:card" content="summary">
 <meta property="og:image" content="https://eloisehe.here/photo.jpg">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#F6F1E9" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1A1612" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F5F1EA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171A16" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23FF1F8E'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='white' text-anchor='middle'%3EEH%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Eloise He","alternateName":"Xitong He","url":"https://eloisehe.here/","jobTitle":"Data Analyst","affiliation":{"@type":"CollegeOrUniversity","name":"University of Washington"},"sameAs":["https://github.com/xitong-eloise-he","https://www.linkedin.com/in/xitong-he-2061763b2/"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
 <style>
-/* Layout after the reference the user picked; beige palette per user: cream ground, warm taupe + terracotta, bold Poppins. Body text stays dark for readability. */
+/* Layout after the reference the user picked; sage palette per user: oat ground, sage green card, headings and buttons, bold Poppins. Body text stays dark for readability. */
 :root{
-  --bg:#F6F1E9; --panel:#FFFCF7; --soft:#EFE7DB;
-  --ink:#2B241D; --body:#4A4239; --muted:#7A7064; --line:#E4DACB;
-  --violet:#7A6448; --violet-deep:#5E4B34; --violet-soft:#EFE5D6; --on-violet:#FFFFFF; --on-violet-muted:rgba(255,255,255,.75);
-  --pink:#C2553A; --pink-deep:#A8452D; --pink-soft:#F5DFD5; --block:#E7DAC6;
-  --shadow:0 2px 6px rgba(70,50,30,.05),0 12px 32px rgba(70,50,30,.07);
-  --shadow-hover:0 4px 10px rgba(70,50,30,.07),0 22px 48px rgba(70,50,30,.13);
+  --bg:#F5F1EA; --panel:#FFFDF9; --soft:#ECE8DF;
+  --ink:#2A2D27; --body:#474A43; --muted:#767970; --line:#E1DCD1;
+  --violet:#5F7059; --violet-deep:#4A5945; --violet-soft:#E7ECE3; --on-violet:#FFFFFF; --on-violet-muted:rgba(255,255,255,.75);
+  --pink:#4E5F49; --pink-deep:#3C4A38; --pink-soft:#E3EADF; --block:#DFE5D9;
+  --shadow:0 2px 6px rgba(50,60,45,.05),0 12px 32px rgba(50,60,45,.07);
+  --shadow-hover:0 4px 10px rgba(50,60,45,.07),0 22px 48px rgba(50,60,45,.13);
   --sans:"Poppins",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#1A1612; --panel:#221D18; --soft:#29231D; --ink:#F3ECE2; --body:#D2C8BB; --muted:#9C9284; --line:#3A3229;
-  --violet:#C9AE88; --violet-deep:#8C7356; --violet-soft:#332A21; --pink:#E07A5F; --pink-deep:#C9654B; --pink-soft:#3A251E; --block:#2C251E;
+  --bg:#171A16; --panel:#1F231D; --soft:#252A23; --ink:#EEF0EA; --body:#C9CDC3; --muted:#959A8E; --line:#333A30;
+  --violet:#6E8167; --violet-deep:#5F7059; --violet-soft:#2A3227; --pink:#6E8167; --pink-deep:#7E9475; --pink-soft:#2A3227; --block:#232A21;
   --shadow:none; --shadow-hover:0 18px 40px rgba(0,0,0,.45);
 }}
 :root[data-theme="dark"]{
-  --bg:#1A1612; --panel:#221D18; --soft:#29231D; --ink:#F3ECE2; --body:#D2C8BB; --muted:#9C9284; --line:#3A3229;
-  --violet:#C9AE88; --violet-deep:#8C7356; --violet-soft:#332A21; --pink:#E07A5F; --pink-deep:#C9654B; --pink-soft:#3A251E; --block:#2C251E;
+  --bg:#171A16; --panel:#1F231D; --soft:#252A23; --ink:#EEF0EA; --body:#C9CDC3; --muted:#959A8E; --line:#333A30;
+  --violet:#6E8167; --violet-deep:#5F7059; --violet-soft:#2A3227; --pink:#6E8167; --pink-deep:#7E9475; --pink-soft:#2A3227; --block:#232A21;
   --shadow:none; --shadow-hover:0 18px 40px rgba(0,0,0,.45);
 }
 *{box-sizing:border-box}
@@ -550,7 +550,7 @@ document.getElementById('yr').textContent = new Date().getFullYear();
   // Repos already shown as hand-made cards above, plus this site's own repo.
   const SKIP = new Set(['gomoku', 'sudoku', 'treehole', 'ga4-funnel-analysis', 'app-review-insights', 'lasers-in-the-night-sky', USER + '.github.io']);
   const HIDE_TOPIC = 'hide-from-site';   // add this topic on GitHub to keep a repo off the site
-  const PALETTE = ['#EFE5D6', '#F5DFD5', '#E8E2D2', '#EDE3D3'];
+  const PALETTE = ['#E7ECE3', '#EDE8DD', '#E2E8DC', '#EEEAE0'];
   const CACHE = 'gh-repos-v1';
   const grid = document.getElementById('grid'), count = document.getElementById('projCount'), stat = document.getElementById('projStat');
   const base = grid.querySelectorAll('article.card').length;
